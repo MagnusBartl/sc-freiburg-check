@@ -540,3 +540,42 @@ Experteneinschaetzungen:
 
 Hinweis: api.openligadb.de und praktisch alle anderen externen Domains (kicker.de, wikipedia.org, sportschau.de, ligainsider.de) bleiben per WebFetch vollstaendig gesperrt (DNS-Aufloesung schlaegt fehl). Alle Daten stammen aus WebSearch-Recherchen. Fuer die Bundesliga-Punkte von Bayern/Dortmund nach dem 8. Spieltag gab es widersprüchliche Quellen (Sportschau: 20:17 vs. Mehrheitskonsens aus sport.de/bulibox/fussballnationalmannschaft.net: 18:18 Punkte); hier wurde der Mehrheitskonsens verwendet. Die genaue Tabellenplatzierung des SC Freiburg in der Conference-League-Ligaphase nach dem 3. Spieltag liess sich trotz mehrerer Anfragen nicht verlaesslich bestaetigen (Quellen nennen widerspruechlich Platz 10, 11 oder 14) und wurde daher nicht aufgenommen. Der Wochentag des Bundesliga-Spiels gegen RB Leipzig am 29.11. wird von einer Fanseite abweichend auf den 28.11. datiert; hier wurde das offizielle Vereinsdatum (29.11.) verwendet.
 ```
+
+## 2026-11-13
+
+```
+Naechste 5 Spiele:
+2026-11-21 - Bundesliga (10. Spieltag) - SV Elversberg vs. SC Freiburg
+2026-11-26 - Conference League (Ligaphase, 4. Spieltag) - SC Freiburg vs. FC Twente Enschede
+2026-11-28 - Bundesliga (11. Spieltag) - SC Freiburg vs. RB Leipzig
+2026-12-02 - DFB-Pokal (Achtelfinale) - 1. FC Kaiserslautern vs. SC Freiburg
+2026-12-10 - Conference League (Ligaphase, 5. Spieltag) - SC Freiburg vs. Panathinaikos FC
+
+Bundesliga: Läuft, naechstes Spiel 21.11.2026, 15:30 Uhr, Auswaertsspiel bei SV Elversberg (10. Spieltag). Tabellenplatz 3, 19 Punkte, 9 Spiele (6S/1U/2N), Tordifferenz +10.
+
+Letzte Ergebnisse:
+- 08.11.2026 (9. Spieltag): SC Freiburg 2:0 1. FC Union Berlin
+- 31.10.2026 (8. Spieltag): FC Augsburg 1:2 SC Freiburg
+- 25.10.2026 (7. Spieltag): SC Freiburg 1:3 FC Bayern München
+- 18.10.2026 (6. Spieltag): Bayer Leverkusen 2:1 SC Freiburg
+- 11.10.2026 (5. Spieltag): SC Freiburg 2:1 FC Schalke 04
+
+DFB-Pokal: Achtelfinale erreicht - Spiel am 02.12., 18:00 Uhr bei 1. FC Kaiserslautern (Fritz-Walter-Stadion, auswärts)
+
+Conference League: Ligaphase läuft, 6 Punkte aus 3 Spielen - naechster Termin 26.11.2026, 21:00 Uhr daheim gegen FC Twente Enschede (4. Spieltag)
+
+News der Woche:
+- Zurück auf Platz drei: 2:0-Heimsieg gegen 1. FC Union Berlin (08.11.) durch Khedira-Eigentor (55.) und Suzuki-Tor (67.); Grifo scheitert mit Elfmeter an Rönnow
+- Freiburg nach 9 Spieltagen mit 19 Punkten auf Platz 3, nur zwei Zähler hinter dem Spitzenduo Bayern/Dortmund (je 21 Punkte)
+- Naechste Aufgabe nach der Laenderspielpause: Auswaerts beim Aufsteiger SV Elversberg (21.11.)
+- Conference League: Blick richtet sich auf das Heimspiel gegen FC Twente Enschede am 26.11. (4. Spieltag der Ligaphase)
+- Aktuelle, konkret datierte Verletzungs-/Transfermeldungen der Woche waren per WebSearch nicht zuverlässig auffindbar
+
+Experteneinschaetzungen:
+- ZDF: Freiburg knackt Unions gut organisiertes Abwehr-Bollwerk erst spaet, gewinnt aber verdient durch Geduld und einen cleveren Suzuki-Treffer
+- ran.de/Joyn: Ordnet den Sieg als Rueckkehr auf Tabellenplatz drei ein, Vorsprung aufs Spitzenduo bleibt aber gering
+- bulinews.com: Union Berlin weitgehend harmlos, Freiburg trotz verschossenem Elfmeter nie wirklich gefaehrdet
+- getfootballnewsgermany.com: Hebt Suzuki (Torschuetze und Vorbereiter) sowie die stabile Defensive als Schluessel zum Erfolg hervor
+
+Hinweis: api.openligadb.de und praktisch alle anderen externen Domains bleiben per WebFetch vollstaendig gesperrt (DNS-Aufloesung schlaegt fehl); alle Daten stammen aus WebSearch-Recherchen. Die Bundesliga-Tabellenplaetze 4-8 liessen sich diese Woche trotz mehrfacher Anfragen NICHT verlaesslich ermitteln (widersprüchliche bzw. nicht aktualisierte Tabellenstaende bei Sportschau, Hessenschau, kicker, fcbayern.com) und wurden daher bewusst weggelassen statt geraten - nur Platz 1-3 sind mehrfach quellenuebereinstimmend belegt. Der Wochentag des Spiels gegen RB Leipzig bleibt uneinheitlich (28. oder 29.11., je nach Quelle). Die Platzierung in der Conference-League-Ligaphasentabelle liess sich weiterhin nicht verlaesslich ermitteln.
+```
