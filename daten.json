@@ -1,18 +1,18 @@
 {
-  "aktualisiert_am": "2026-11-13",
+  "aktualisiert_am": "2026-11-20",
   "saison": "2026/27",
-  "hinweis_datenquelle": "api.openligadb.de ist in dieser Ausführungsumgebung per WebFetch weiterhin vollständig gesperrt (DNS-Auflösung schlägt fehl), ebenso praktisch alle anderen externen Domains per direktem WebFetch. Alle Zahlen stammen daher ausschließlich aus WebSearch-Recherchen. Die Bundesliga-Tabellenplätze 4 bis 8 ließen sich diese Woche trotz mehrfacher Anfragen NICHT verlässlich ermitteln: zahlreiche Quellen (Sportschau, Hessenschau, kicker, fcbayern.com) zeigten für den 9. Spieltag widersprüchliche oder noch unausgefüllte (0 Spiele) Tabellenstände, teils aus falschen Saisons oder Spieltagen. Um keine Zahlen zu erfinden, enthält der Tabellenausschnitt daher nur die klar mehrfach quellenübereinstimmend bestätigten Plätze 1-3 (Bayern, Dortmund, Freiburg). Der genaue Wochentag des Bundesliga-Spiels gegen RB Leipzig (28. oder 29.11.) bleibt je nach Quelle uneinheitlich (t-online/hessenschau: 28.11.; Sky/LigaInsider: 29.11.) - vor Anpfiff verifizieren.",
+  "hinweis_datenquelle": "api.openligadb.de und praktisch alle anderen externen Domains sind in dieser Ausführungsumgebung per direktem WebFetch gesperrt (DNS-Auflösung schlägt fehl). Alle Zahlen stammen daher ausschließlich aus WebSearch-Recherchen. Die Bundesliga-Tabellenplätze 4 bis 8 ließen sich trotz mehrfacher Anfragen weiterhin NICHT verlässlich ermitteln (Quellen zeigten veraltete Saisonend-Tabellen oder widersprüchliche Zwischenstände). Die Conference-League-Tabelle ist ebenfalls nur teilweise verlässlich: mehrere Quellen (Canal+, ran.de, fussballdaten.de) bestätigen Freiburg auf Rang 13/14 mit 6 Punkten, eine vollständige 36-Teams-Tabelle mit allen Nachbarplätzen war aber nicht auffindbar. Kein Bundesliga-Spiel fand zwischen dem 9. Spieltag (08.11.) und heute statt (Länderspielpause), daher ist der Tabellenstand unverändert zur Vorwoche.",
   "naechste_spiele": [
-    {"datum": "2026-11-21", "wettbewerb": "Bundesliga (10. Spieltag)", "heimteam": "SV Elversberg", "auswaertsteam": "SC Freiburg", "hinweis": "Anstoß 15:30 Uhr, Auswärtsspiel, Ursapharm-Arena"},
-    {"datum": "2026-11-26", "wettbewerb": "Conference League (Ligaphase, 4. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "FC Twente Enschede", "hinweis": "Anstoß 21:00 Uhr, Heimspiel, Europa-Park Stadion"},
-    {"datum": "2026-11-28", "wettbewerb": "Bundesliga (11. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "RB Leipzig", "hinweis": "Quellen uneinheitlich: t-online/hessenschau nennen Samstag 28.11., Sky/LigaInsider nennen Sonntag 29.11. - vor Anpfiff verifizieren"},
-    {"datum": "2026-12-02", "wettbewerb": "DFB-Pokal (Achtelfinale)", "heimteam": "1. FC Kaiserslautern", "auswaertsteam": "SC Freiburg", "hinweis": "Anstoß 18:00 Uhr, Fritz-Walter-Stadion, Auswärtsspiel beim Zweitligisten"},
+    {"datum": "2026-11-21", "wettbewerb": "Bundesliga (10. Spieltag)", "heimteam": "SV Elversberg", "auswaertsteam": "SC Freiburg", "hinweis": "Anstoß laut den meisten Quellen 15:30 Uhr (vereinzelt 14:30 Uhr genannt), Ursapharm-Arena, Auswärtsspiel - Uhrzeit vor Anpfiff verifizieren"},
+    {"datum": "2026-11-26", "wettbewerb": "Conference League (Ligaphase, 4. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "FC Twente Enschede", "hinweis": "Anstoß Donnerstag, 21:00 Uhr, Europa-Park Stadion"},
+    {"datum": "2026-11-28", "wettbewerb": "Bundesliga (11. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "RB Leipzig", "hinweis": "Datum laut Quellen uneinheitlich (28. oder 29.11.), Anstoßzeit teils noch nicht final von der DFL terminiert - vor Anpfiff verifizieren"},
+    {"datum": "2026-12-02", "wettbewerb": "DFB-Pokal (Achtelfinale)", "heimteam": "1. FC Kaiserslautern", "auswaertsteam": "SC Freiburg", "hinweis": "Fritz-Walter-Stadion, Auswärtsspiel beim Zweitligisten; genaue Anstoßzeit laut Quellen diese Woche noch nicht final terminiert"},
     {"datum": "2026-12-10", "wettbewerb": "Conference League (Ligaphase, 5. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "Panathinaikos FC", "hinweis": "Heimspiel, Europa-Park Stadion"}
   ],
   "bundesliga": {
     "status": "laeuft",
     "status_label": "Läuft",
-    "naechstes_spiel": "21.11.2026, 15:30 Uhr, Auswärtsspiel bei SV Elversberg (10. Spieltag)",
+    "naechstes_spiel": "21.11.2026, vorauss. 15:30 Uhr, Auswärtsspiel bei SV Elversberg (10. Spieltag)",
     "tabellenplatz": 3,
     "punkte": 19,
     "spiele": 9,
@@ -25,7 +25,7 @@
       {"platz": 2, "verein": "Borussia Dortmund", "spiele": 9, "tordifferenz": 9, "punkte": 21, "hervorheben": false},
       {"platz": 3, "verein": "SC Freiburg", "spiele": 9, "tordifferenz": 10, "punkte": 19, "hervorheben": true}
     ],
-    "tabellenausschnitt_hinweis": "Nur die Plätze 1-3 sind diese Woche mehrfach quellenübereinstimmend belegt (Freiburg auf Platz 3, daher keine Vereine davor außer Bayern/Dortmund). Die Plätze 4-18 ließen sich trotz mehrfacher Anfragen nicht verlässlich ermitteln, da verfügbare Tabellenquellen für den 9. Spieltag widersprüchliche oder nicht aktualisierte Stände zeigten."
+    "tabellenausschnitt_hinweis": "Nur die Plätze 1-3 sind diese Woche mehrfach quellenübereinstimmend belegt. Die Plätze 4-18 ließen sich trotz mehrfacher Anfragen erneut nicht verlässlich ermitteln, da verfügbare Tabellenquellen widersprüchliche oder veraltete Saisonend-Stände zeigten. Der Tabellenstand ist unverändert zur Vorwoche, da wegen der Länderspielpause kein Bundesliga-Spieltag stattfand."
   },
   "letzte_ergebnisse": [
     {"datum": "2026-11-08", "wettbewerb": "Bundesliga 2026/27 (9. Spieltag)", "heimteam": "SC Freiburg", "ergebnis": "2:0", "auswaertsteam": "1. FC Union Berlin"},
@@ -37,16 +37,16 @@
   "dfb_pokal": {
     "status": "achtelfinale_angesetzt",
     "status_label": "Achtelfinale erreicht - Spiel am 02.12. bei 1. FC Kaiserslautern",
-    "naechste_runde": {"runde": "Achtelfinale", "datum": "02.12.2026, 18:00 Uhr", "gegner": "1. FC Kaiserslautern", "ort": "Fritz-Walter-Stadion, Kaiserslautern (auswärts)"},
+    "naechste_runde": {"runde": "Achtelfinale", "datum": "02.12.2026 (Anstoßzeit laut Quellen diese Woche noch nicht final terminiert, zuvor war 18:00 Uhr genannt)", "gegner": "1. FC Kaiserslautern", "ort": "Fritz-Walter-Stadion, Kaiserslautern (auswärts)"},
     "ergebnisse": [
       {"runde": "1. Runde", "heimteam": "Fortuna Düsseldorf", "ergebnis": "1:5", "auswaertsteam": "SC Freiburg"},
       {"runde": "2. Runde", "heimteam": "SC Freiburg", "ergebnis": "3:2", "auswaertsteam": "VfL Wolfsburg"}
     ],
-    "hinweis": "Die Achtelfinal-Auslosung fand am 01.11.2026 im Deutschen Fußballmuseum in Dortmund statt: Freiburg trifft auswärts auf den Zweitligisten 1. FC Kaiserslautern, Anstoß am 02.12.2026 um 18:00 Uhr im Fritz-Walter-Stadion. Eine zweite Quellenbestätigung für Datum/Uhrzeit war diese Woche per WebSearch nicht auffindbar, der Termin gilt aber seit mehreren Wochen unverändert."
+    "hinweis": "Die Achtelfinal-Auslosung fand am 01.11.2026 statt: Freiburg trifft auswärts auf den Zweitligisten 1. FC Kaiserslautern. Mehrere Quellen bestätigen den 02.12.2026 als Termin, die genaue Anstoßzeit war diese Woche aber noch nicht einheitlich bestätigt."
   },
   "conference_league": {
     "status": "ligaphase_laeuft",
-    "status_label": "Ligaphase läuft - 6 Punkte aus 3 Spielen nach Auswärtssieg bei Trabzonspor",
+    "status_label": "Ligaphase läuft - 6 Punkte aus 3 Spielen, Rang 13/14 nach Auswärtssieg bei Trabzonspor",
     "qualifikationsweg": "Play-off-Teilnahme über die Bundesliga-Platzierung 2025/26 - erste Teilnahme des SC Freiburg an diesem Wettbewerb. Play-off-Gegner war Motherwell FC (Schottland): 3:1-Sieg im Hinspiel (20.08., auswärts), 4:1-Sieg im Rückspiel (27.08., daheim), Gesamtscore 7:2.",
     "termine": [
       {"phase": "Play-offs", "datum": "20. & 27.08.2026 (gegen Motherwell FC, gewonnen)"},
@@ -57,58 +57,52 @@
       {"phase": "Ligaphase, 5. Spieltag: SC Freiburg – Panathinaikos FC", "datum": "10.12.2026"},
       {"phase": "Ligaphase, 6. Spieltag: FK Kauno Žalgiris – SC Freiburg", "datum": "17.12.2026"}
     ],
-    "tabellenausschnitt": [],
-    "tabellenausschnitt_hinweis": "Freiburg hat nach dem 3. Spieltag weiterhin 6 Punkte, die genaue Platzierung in der 36-Teams-Ligaphasentabelle ließ sich auch diese Woche trotz mehrerer Anfragen nicht verlässlich bestätigen (verfügbare Tabellenseiten zeigten leere oder widersprüchliche Stände). Um keine Zahl zu erfinden, wird hier weiterhin auf einen Tabellenausschnitt verzichtet. Der 4. Spieltag gegen Twente (26.11.) steht noch aus.",
-    "ergebnisse": [
-      {"runde": "Play-off Hinspiel", "heimteam": "Motherwell FC", "ergebnis": "1:3", "auswaertsteam": "SC Freiburg"},
-      {"runde": "Play-off Rückspiel", "heimteam": "SC Freiburg", "ergebnis": "4:1", "auswaertsteam": "Motherwell FC"},
-      {"runde": "Ligaphase, 1. Spieltag", "heimteam": "SC Freiburg", "ergebnis": "3:2", "auswaertsteam": "FK Jablonec"},
-      {"runde": "Ligaphase, 2. Spieltag", "heimteam": "AS Monaco", "ergebnis": "3:0", "auswaertsteam": "SC Freiburg"},
-      {"runde": "Ligaphase, 3. Spieltag", "heimteam": "Trabzonspor", "ergebnis": "0:1", "auswaertsteam": "SC Freiburg"}
-    ]
+    "tabellenausschnitt": [
+      {"platz": 1, "verein": "AS Monaco", "spiele": 3, "tordifferenz": 6, "punkte": 9, "hervorheben": false},
+      {"platz": 2, "verein": "Panathinaikos FC", "spiele": 3, "tordifferenz": 3, "punkte": 9, "hervorheben": false},
+      {"platz": 3, "verein": "FC Lugano", "spiele": 3, "tordifferenz": null, "punkte": 9, "hervorheben": false},
+      {"platz": 13, "verein": "SC Freiburg", "spiele": 3, "tordifferenz": -1, "punkte": 6, "hervorheben": true},
+      {"platz": 14, "verein": "Trabzonspor", "spiele": 3, "tordifferenz": null, "punkte": 6, "hervorheben": false}
+    ],
+    "tabellenausschnitt_hinweis": "Mehrere Quellen (Canal+, ran.de, fussballdaten.de) bestätigen übereinstimmend Freiburg mit 6 Punkten und 4:5 Toren nach 3 Spielen auf Rang 13 bzw. 14 der 36-Teams-Ligaphasentabelle (eine Sky-Quelle nennt Rang 13, andere Rang 14). Monaco, Panathinaikos und Lugano führen mit je 9 Punkten. Die direkten Nachbarplätze um Freiburg (Rang 10-12 bzw. 15-17) sowie exakte Tordifferenzen einzelner Teams ließen sich trotz mehrfacher Anfragen nicht vollständig verlässlich ermitteln, daher ist der Ausschnitt lückenhaft."
   },
   "news": [
     {
       "titel": "Zurück auf Platz drei: Freiburg schlägt auch Union Berlin",
-      "zusammenfassung": "Am 08.11.2026 gewann der SC Freiburg das Heimspiel gegen 1. FC Union Berlin mit 2:0 (0:0). Ein Eigentor von Rani Khedira (55., nach Vorarbeit von Beste/Suzuki) und ein Treffer von Yuito Suzuki (67., Vorlage Scherhant) sorgten für den Sieg. Vincenzo Grifo scheiterte zudem mit einem Elfmeter an Torhüter Frederik Rönnow. Freiburg kletterte mit 19 Punkten aus 9 Spielen zurück auf Platz drei, nur zwei Zähler hinter dem Spitzenduo Bayern/Dortmund (je 21 Punkte).",
+      "zusammenfassung": "Am 08.11.2026 gewann der SC Freiburg das Heimspiel gegen 1. FC Union Berlin mit 2:0 (0:0). Ein Eigentor von Rani Khedira (56., nach Vorarbeit von Beste/Suzuki) und ein Treffer von Yuito Suzuki (67.) sorgten für den Sieg. Freiburg bleibt mit 19 Punkten aus 9 Spielen auf Platz drei, zwei Zähler hinter dem Spitzenduo Bayern/Dortmund (je 21 Punkte).",
       "quelle_url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-sc-freiburg-union-berlin-suzuki-100.html"
     },
     {
-      "titel": "Spielerbewertungen: Souveräner Auftritt gegen Union",
-      "zusammenfassung": "getfootballnewsgermany.com analysiert den 2:0-Erfolg gegen Union Berlin im Detail und attestiert der Mannschaft eine kontrollierte, abgeklärte Leistung gegen eine tief stehende Union-Defensive, die erst nach der Halbzeitpause geknackt werden konnte.",
-      "quelle_url": "https://www.getfootballnewsgermany.com/2026/bundesliga-md9-freiburg-union-ratings/"
+      "titel": "Länderspielpause: Zehn Freiburger Nationalspieler im Einsatz",
+      "zusammenfassung": "Während der Länderspielpause wurden zehn Spieler des SC Freiburg von ihren Nationalverbänden einberufen. Flügelspieler Philipp Treu gab dabei sein Debüt für die deutsche A-Nationalmannschaft unter Jürgen Klopp und erhielt für seinen Auftritt Lob, unter anderem von Jonathan Tah.",
+      "quelle_url": "https://www.scfreiburg.com/en/latest/news"
     },
     {
-      "titel": "Nächste Aufgabe: Auswärts bei Aufsteiger Elversberg",
-      "zusammenfassung": "Nach der Länderspielpause reist Freiburg am 21.11.2026 (15:30 Uhr) zum Aufsteiger SV Elversberg (10. Spieltag) in die Ursapharm-Arena. Aktuelle, konkret datierte Vereinsmeldungen zu Kaderfragen (Verletzungen/Sperren) vor diesem Spiel waren per WebSearch diese Woche nicht zuverlässig auffindbar.",
+      "titel": "Kadersorgen vor Elversberg: Atubolu und Röhl angeschlagen",
+      "zusammenfassung": "Torhüter Noah Atubolu reiste mit Rückenbeschwerden angeschlagen von der U21-Länderspielreise ab, die Ausfalldauer ist noch unklar. Merlin Röhl zog sich im Länderspiel gegen Polen eine Verletzung zu. Max Rosenfelder ist nach wochenlanger Pause dagegen zurück im Kader.",
+      "quelle_url": "https://www.ligainsider.de/noah-atubolu_22000/sc-freiburg-noah-atubolu-angeschlagen-von-u21-abgereist-366610/"
+    },
+    {
+      "titel": "Nächste Aufgabe: Auswärts bei Aufsteiger Elversberg - mögliches 300. Bundesliga-Siegerspiel",
+      "zusammenfassung": "Nach der Länderspielpause reist Freiburg am 21.11.2026 zum Aufsteiger SV Elversberg (10. Spieltag). Laut Vorschau hat Freiburg in der Saison 2026/27 bislang nur eines von 16 Pflichtspielen unentschieden gespielt, ein Sieg wäre zudem der 300. Bundesliga-Erfolg der Vereinsgeschichte. Das Hinspiel in dieser Saison hatte Freiburg mit 2:0 gewonnen.",
       "quelle_url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/10/sv-elversberg-vs-sport-club-freiburg/news"
-    },
-    {
-      "titel": "Conference League: Twente-Heimspiel am 26.11. im Blick",
-      "zusammenfassung": "Nach dem Auswärtssieg bei Trabzonspor (1:0, Tor Kübler) richtet sich der Blick in der Ligaphase auf das Heimspiel gegen FC Twente Enschede am 26.11.2026 (4. Spieltag), mit dem Freiburg seine Ausgangsposition für die K.o.-Runde verbessern will.",
-      "quelle_url": "https://www.scfreiburg.com/en/latest/first-team/news/2026-27/getting-going-against-jablonec-finishing-up-in-lithuania/"
     }
   ],
   "experteneinschaetzungen": [
     {
       "quelle": "ZDF (zdfheute.de)",
-      "einschaetzung": "Würdigt, dass Freiburg mit dem 2:0 gegen Union Berlin das gut organisierte Abwehr-Bollwerk der Gäste erst spät knacken konnte, aber durch Geduld und einen cleveren Treffer von Suzuki verdient gewann - die Siegesserie wird damit fortgesetzt.",
+      "einschaetzung": "Würdigt, dass Freiburg mit dem 2:0 gegen Union Berlin das gut organisierte Abwehr-Bollwerk der Gäste erst spät knacken konnte, aber durch Geduld und einen cleveren Treffer von Suzuki verdient gewann - die Rückkehr auf Platz drei wird als Bestätigung des starken Saisonstarts gewertet.",
       "quelle_url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/sc-freiburg-union-berlin-saison-2026-27-100.html"
     },
     {
-      "quelle": "ran.de/Joyn",
-      "einschaetzung": "Ordnet den Sieg gegen Union Berlin als Rückkehr auf Tabellenplatz drei ein und betont, dass Freiburg damit erneut gegen einen unangenehmen Gegner seine Pflichtaufgabe löste, obwohl der Vorsprung auf das Spitzenduo gering bleibt.",
-      "quelle_url": "https://ran.joyn.de/sports/fussball/bundesliga/bundesliga-zurueck-auf-platz-drei-sc-freiburg-siegt-auch-gegen-union-berlin-213795"
+      "quelle": "news.de",
+      "einschaetzung": "Ordnet Freiburgs Punktgleichheit mit Bayer Leverkusen und den dritten Tabellenplatz nach dem 9. Spieltag als aktuell direkten Champions-League-Rang ein - ein bemerkenswerter Saisonstart angesichts der Ausgangslage im Sommer.",
+      "quelle_url": "https://www.news.de/sport/860129368/sc-freiburg-ergebnis-aktuell-1-3-gegen-fc-bayern-muenchen-tabelle-und-statistik/1/"
     },
     {
-      "quelle": "bulinews.com",
-      "einschaetzung": "Beschreibt Union Berlin als weitgehend harmlos und Freiburg als über weite Strecken kontrolliert und ungefährdet überlegen - trotz des verschossenen Elfmeters von Grifo sei der Sieg nie wirklich in Gefahr gewesen.",
-      "quelle_url": "https://bulinews.com/freiburg-coast-victory-over-toothless-union-berlin"
-    },
-    {
-      "quelle": "getfootballnewsgermany.com",
-      "einschaetzung": "Hebt in den Einzelbewertungen insbesondere Yuito Suzuki (Torschütze und maßgeblicher Vorbereiter beim Eigentor) sowie die stabile Defensive um Torhüter Noah Atubolu/Backhaus als Schlüssel zum Erfolg hervor.",
-      "quelle_url": "https://www.getfootballnewsgermany.com/2026/bundesliga-md9-freiburg-union-ratings/"
+      "quelle": "bundesliga.com (Spielvorschau Elversberg)",
+      "einschaetzung": "Hebt hervor, dass Freiburg in der laufenden Saison in 16 Pflichtspielen nur einmal unentschieden gespielt hat - ein Hinweis auf die Entschlossenheit der Mannschaft, Spiele für sich zu entscheiden statt sie ausbluten zu lassen.",
+      "quelle_url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/10/sv-elversberg-vs-sport-club-freiburg/news"
     }
   ]
 }

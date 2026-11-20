@@ -1,5 +1,40 @@
 # SC Freiburg – Ergebnisverlauf
 
+## 2026-11-20
+
+```
+Naechste 5 Spiele:
+2026-11-21 - Bundesliga (10. Spieltag) - SV Elversberg vs. SC Freiburg
+2026-11-26 - Conference League (Ligaphase, 4. Spieltag) - SC Freiburg vs. FC Twente Enschede
+2026-11-28 - Bundesliga (11. Spieltag) - SC Freiburg vs. RB Leipzig
+2026-12-02 - DFB-Pokal (Achtelfinale) - 1. FC Kaiserslautern vs. SC Freiburg
+2026-12-10 - Conference League (Ligaphase, 5. Spieltag) - SC Freiburg vs. Panathinaikos FC
+
+Bundesliga: Läuft, Tabellenplatz 3, 19 Punkte aus 9 Spielen (6S/1U/2N), Tordifferenz +10 - unveraendert zur Vorwoche (Laenderspielpause)
+
+Letzte Ergebnisse:
+- 08.11.2026 (9. Spieltag): SC Freiburg 2:0 1. FC Union Berlin
+- 31.10.2026 (8. Spieltag): FC Augsburg 1:2 SC Freiburg
+- 25.10.2026 (7. Spieltag): SC Freiburg 1:3 FC Bayern München
+- 18.10.2026 (6. Spieltag): Bayer Leverkusen 2:1 SC Freiburg
+- 11.10.2026 (5. Spieltag): SC Freiburg 2:1 FC Schalke 04
+
+DFB-Pokal: Achtelfinale erreicht - Auswaertsspiel am 02.12.2026 bei 1. FC Kaiserslautern (Fritz-Walter-Stadion)
+
+Conference League: Ligaphase laeuft - 6 Punkte aus 3 Spielen, Rang 13/14 von 36 - naechstes Spiel 26.11. daheim gegen FC Twente Enschede
+
+News der Woche:
+- Freiburg gewinnt 2:0 gegen Union Berlin (Eigentor Khedira, Tor Suzuki) und bleibt Dritter
+- Laenderspielpause: zehn Freiburger Nationalspieler im Einsatz, Philipp Treu gibt Debuet fuer die deutsche A-Nationalmannschaft unter Klopp
+- Kadersorgen vor Elversberg: Atubolu (Ruecken) und Roehl angeschlagen, Rosenfelder zurueck im Kader
+- Vorschau Elversberg: moegliches 300. Bundesliga-Siegerspiel, bislang nur 1 von 16 Pflichtspielen unentschieden in dieser Saison
+
+Experteneinschaetzungen:
+- ZDF: Sieg gegen Union Berlin verdient, Rueckkehr auf Platz 3 bestaetigt starken Saisonstart
+- news.de: Punktgleichheit mit Leverkusen auf Platz 3 entspricht aktuell einem Champions-League-Rang
+- bundesliga.com: Nur 1 Unentschieden in 16 Pflichtspielen zeigt Entschlossenheit, Spiele zu gewinnen statt ausbluten zu lassen
+```
+
 ## 2026-08-07
 
 ```
