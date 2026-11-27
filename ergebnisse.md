@@ -1,5 +1,42 @@
 # SC Freiburg – Ergebnisverlauf
 
+## 2026-11-27
+
+```
+Naechste 5 Spiele:
+2026-11-29 - Bundesliga (11. Spieltag) - SC Freiburg vs. RB Leipzig
+2026-12-02 - DFB-Pokal (Achtelfinale) - 1. FC Kaiserslautern vs. SC Freiburg
+2026-12-05 - Bundesliga (12. Spieltag) - SC Freiburg vs. TSG Hoffenheim
+2026-12-10 - Conference League (Ligaphase, 5. Spieltag) - SC Freiburg vs. Panathinaikos FC
+2026-12-17 - Conference League (Ligaphase, 6. Spieltag) - FK Kauno Žalgiris vs. SC Freiburg
+
+Bundesliga: Läuft, naechstes Spiel 29.11.2026, vorauss. 15:30 Uhr, Heimspiel gegen RB Leipzig (11. Spieltag). 22 Punkte aus 10 Spielen (7S/1U/2N), Tordifferenz +11 - genauer Tabellenplatz diese Woche nicht verlaesslich ermittelbar.
+
+Letzte Ergebnisse:
+- 21.11.2026 (10. Spieltag): SV Elversberg 0:1 SC Freiburg
+- 08.11.2026 (9. Spieltag): SC Freiburg 2:0 1. FC Union Berlin
+- 31.10.2026 (8. Spieltag): FC Augsburg 1:2 SC Freiburg
+- 25.10.2026 (7. Spieltag): SC Freiburg 1:3 FC Bayern München
+- 18.10.2026 (6. Spieltag): Bayer Leverkusen 2:1 SC Freiburg
+
+DFB-Pokal: Achtelfinale erreicht - Auswaertsspiel am 02.12.2026 bei 1. FC Kaiserslautern (Fritz-Walter-Stadion), genaue Anstoßzeit noch nicht verlässlich bestätigt
+
+Conference League: Ligaphase laeuft - 9 Punkte aus 4 Spielen nach dramatischem 2:1-Last-Minute-Sieg gegen FC Twente Enschede (26.11.) - naechstes Spiel 10.12. daheim gegen Panathinaikos FC
+
+News der Woche:
+- Abgezockter Arbeitssieg bei Aufsteiger Elversberg: 0:1 durch Matanović (68.), ein vermeintliches 0:2 von Suzuki wird wegen Abseits zurückgenommen
+- Dramatischer 2:1-Sieg gegen Twente in der Conference League: Irié (11.) trifft, Taha gleicht per Freistoß aus (62.), Ginter verschießt Foulelfmeter in der Nachspielzeit, Joker Beste trifft im Nachsetzen zum Sieg
+- Karl Steinmann bis Saisonende an Zweitligist Hannover 96 verliehen
+- Dichtes Programm voraus: Leipzig (29.11.), Pokal-Achtelfinale bei Kaiserslautern (02.12.) und Hoffenheim (05.12.) binnen einer Woche
+
+Experteneinschaetzungen:
+- Sky Sport/ZDF: Abgezockter "Arbeitssieg" bei Elversberg - die eine klare Chance eiskalt genutzt, danach konzentriert verteidigt
+- t-online.de: 2:1 gegen Twente als mentaler Charaktertest - trotz verschossenem Elfmeter nicht nachgelassen, Joker Beste belohnt in letzter Sekunde, wichtiger Schritt Richtung direkte Achtelfinal-Qualifikation
+- bundesliga.com: Freiburg unter Schuster weiterhin im oberen Tabellendrittel etabliert, kollektive und standardstarke Spielweise (rund 40% der Saisontore nach Standards) als Erfolgsrezept
+
+Hinweis: api.openligadb.de und praktisch jede andere externe Domain bleiben per WebFetch vollstaendig gesperrt (DNS-Aufloesung schlaegt fehl); alle Daten stammen aus WebSearch-Recherchen. Der genaue aktuelle Bundesliga-Tabellenplatz von Freiburg und die Platzierungen der Nachbarvereine nach dem 10. Spieltag liessen sich trotz zahlreicher Anfragen diese Woche NICHT verlaesslich ermitteln (nur veraltete Zwischenstaende vom 7.-9. Spieltag verfuegbar) und wurden bewusst nicht geraten. Die exakte Rangfolge innerhalb der Conference-League-Punktgleichheit (5 Vereine bei je 9 Punkten: Ajax, Panathinaikos, Lugano, Twente, Trabzonspor) liess sich ebenfalls nicht abschliessend verifizieren.
+```
+
 ## 2026-11-20
 
 ```
