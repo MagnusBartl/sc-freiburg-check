@@ -1,5 +1,42 @@
 # SC Freiburg – Ergebnisverlauf
 
+## 2026-12-04
+
+```
+Naechste 5 Spiele:
+2026-12-05 - Bundesliga (12. Spieltag) - SC Freiburg vs. TSG Hoffenheim
+2026-12-10 - Conference League (Ligaphase, 5. Spieltag) - SC Freiburg vs. Panathinaikos FC
+2026-12-13 - Bundesliga (13. Spieltag) - 1. FSV Mainz 05 vs. SC Freiburg
+2026-12-17 - Conference League (Ligaphase, 6. Spieltag) - FK Kauno Žalgiris vs. SC Freiburg
+2026-12-19 - Bundesliga (14. Spieltag) - SC Freiburg vs. VfB Stuttgart
+
+Bundesliga: Läuft, naechstes Spiel 05.12.2026, vorauss. 15:30 Uhr, Heimspiel gegen TSG Hoffenheim (12. Spieltag). Tabellenplatz 3, 23 Punkte aus 11 Spielen (7S/2U/2N), Tordifferenz +11.
+
+Letzte Ergebnisse:
+- 29.11.2026 (11. Spieltag): SC Freiburg 2:2 RB Leipzig
+- 21.11.2026 (10. Spieltag): SV Elversberg 0:1 SC Freiburg
+- 08.11.2026 (9. Spieltag): SC Freiburg 2:0 1. FC Union Berlin
+- 31.10.2026 (8. Spieltag): FC Augsburg 1:2 SC Freiburg
+- 25.10.2026 (7. Spieltag): SC Freiburg 1:3 FC Bayern München
+
+DFB-Pokal: Viertelfinale erreicht - Auslosung am 13.12.2026 - 2:1-Sieg im Achtelfinale bei 1. FC Kaiserslautern (02.12.)
+
+Conference League: Ligaphase laeuft - 9 Punkte aus 4 Spielen (unveraendert, kein Spiel diese Woche) - naechstes Spiel 10.12. daheim gegen Panathinaikos FC
+
+News der Woche:
+- Dramatisches 2:2 im Spitzenspiel gegen RB Leipzig (29.11.): Matanović (11.) und Eggestein per Foulelfmeter (43.) bringen Freiburg 2:0 in Führung, Nkunku per Foulelfmeter (53.) und Baumgartner in der Nachspielzeit (90.+3) gleichen aus - Freiburg bleibt Dritter
+- Matanović-Joker schießt Freiburg im DFB-Pokal-Achtelfinale (02.12.) mit 2:1 bei Zweitligist Kaiserslautern ins Viertelfinale - Suzuki trifft vor der Pause, Kanaté gleicht aus, Matanović trifft nach Grifo-Freistoß per Kopf (71.), Engelhardt rettet in der Schlussphase auf der Linie
+- DFB-Pokal-Viertelfinal-Auslosung am 13.12.2026 (ARD), Spiele am 2./3. und 9./10. Februar 2027
+- Dichtes Programm vor der Winterpause: Hoffenheim (05.12.), Panathinaikos (10.12.), Mainz (um den 13.12.), Kauno Žalgiris (17.12.) und Stuttgart (um den 19./20.12.)
+
+Experteneinschaetzungen:
+- news.de: 2:2 gegen Leipzig als Spitzenspiel der Verfolger - zwei Tore Vorsprung und zwei Elfmeter verwertet, am Ende aber zwei Punkte gegen einen direkten Konkurrenten liegengelassen
+- Schwarzwälder Bote: Pokalsieg in Kaiserslautern als "Finaltraum, der weiterlebt" - Matanović und eine stabile Schlussphasen-Abwehr (Engelhardt klärt auf der Linie) bringen Freiburg weiter
+- baden.fm: Freiburg behält auch beim Zweitliga-Underdog die Nerven und bleibt in drei Wettbewerben gleichzeitig konkurrenzfähig
+
+Hinweis: api.openligadb.de und praktisch jede andere externe Domain bleiben per WebFetch vollstaendig gesperrt (DNS-Aufloesung schlaegt fehl); alle Daten stammen aus WebSearch-Recherchen. Die Tordifferenzen von Eintracht Frankfurt (Platz 7) und FC Augsburg (Platz 8) in der Bundesliga-Tabelle sowie mehrere exakte Anstoßzeiten/Wochentage anstehender Spiele (Mainz, Stuttgart) liessen sich diese Woche trotz mehrfacher Anfragen nicht verlaesslich ermitteln und wurden bewusst als "nicht ermittelbar" statt geraten markiert.
+```
+
 ## 2026-11-27
 
 ```
