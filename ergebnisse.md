@@ -1,5 +1,42 @@
 # SC Freiburg – Ergebnisverlauf
 
+## 2026-12-11
+
+```
+Naechste 5 Spiele:
+2026-12-13 - Bundesliga (13. Spieltag) - 1. FSV Mainz 05 vs. SC Freiburg
+2026-12-17 - Conference League (Ligaphase, 6. Spieltag) - FK Kauno Žalgiris vs. SC Freiburg
+2026-12-19 - Bundesliga (14. Spieltag) - SC Freiburg vs. VfB Stuttgart
+2027-01-09 - Bundesliga (15. Spieltag) - 1. FC Köln vs. SC Freiburg
+2027-01-13 - Bundesliga (16. Spieltag) - SC Freiburg vs. Hamburger SV
+
+Bundesliga: Läuft, naechstes Spiel 12./13.12.2026 (Termin unklar), Auswaertsspiel bei 1. FSV Mainz 05 (13. Spieltag). Tabellenplatz 4, 24 Punkte aus 12 Spielen (7S/3U/2N), Tordifferenz +11.
+
+Letzte Ergebnisse:
+- 05.12.2026 (12. Spieltag): SC Freiburg 1:1 TSG Hoffenheim
+- 29.11.2026 (11. Spieltag): SC Freiburg 2:2 RB Leipzig
+- 21.11.2026 (10. Spieltag): SV Elversberg 0:1 SC Freiburg
+- 08.11.2026 (9. Spieltag): SC Freiburg 2:0 1. FC Union Berlin
+- 31.10.2026 (8. Spieltag): FC Augsburg 1:2 SC Freiburg
+
+DFB-Pokal: Viertelfinale erreicht - Auslosung am 13.12.2026 - Gegner steht noch nicht fest
+
+Conference League: Ligaphase läuft - 12 Punkte aus 5 Spielen - 2:1-Comeback-Sieg gegen Panathinaikos (10.12., Rückstand gedreht durch Ginter und Matanović), naechster Termin 17.12.2026 auswaerts bei FK Kauno Žalgiris
+
+News der Woche:
+- 1:1 gegen TSG Hoffenheim (05.12.): Grifo-Führung (26.) reicht nicht, Daghim gleicht aus (37.), Freiburg zieht trotz Chancen nicht an Bayern vorbei
+- Comeback-Sieg gegen Panathinaikos (10.12.): 0:1-Rückstand durch Rastoder (32.) gedreht - Ginter (50.) und Matanović (53.) drehen die Partie, 15. Heimsieg in Serie in Europa
+- Derry Scherhant faellt mit Zehenverletzung bis Jahresende aus, Schuster setzt auf Grifo links
+- Dichtes Restprogramm vor der Winterpause: Mainz (A), Kauno Žalgiris (A), Stuttgart (H) - dazwischen DFB-Pokal-Viertelfinal-Auslosung am 13.12.
+
+Experteneinschaetzungen:
+- ZDF (Klaus Veltmann): Freiburg vergibt trotz Führung und guter Chancen den Sieg gegen Hoffenheim, bleibt hinter dem punktgleichen Bayern zurück
+- t-online: Wuerdigt den "Doppelschlag nach der Pause" gegen Panathinaikos als Beleg fuer Freiburgs europaeische Heimstaerke (15 Siege in Serie)
+- Volksstimme (dpa): Sieht Freiburg weiter als "leisen Herausforderer" im Titelkampf, auch mit Ausfaellen wie Scherhant konkurrenzfaehig in drei Wettbewerben
+
+Hinweis: api.openligadb.de und praktisch alle anderen externen Domains (bundesliga.com, flashscore.de, getfootballnewsgermany.com) bleiben per WebFetch vollstaendig gesperrt (DNS-Aufloesung schlaegt fehl). Alle Daten stammen aus WebSearch-Recherchen. Die Bundesliga-Tabelle (Platz 1-9) ist mehrfach quellenuebereinstimmend belegt (kicker-Konsens). Die Conference-League-Tabelle stammt aus einer einzigen Quelle (dongqiudi) kurz nach Spielschluss - andere Quellen nennen Freiburg uneinheitlich auf Platz 3 statt 4, die Tordifferenzen der Konkurrenten liessen sich nicht bestaetigen. Die exakten Anstosstage/-zeiten fuer Mainz (12./13.12.), Koeln (Fenster 08.-10.01.) und HSV (Fenster 12.-14.01.) waren von der DFL noch nicht final angesetzt bzw. nicht verlaesslich ermittelbar.
+```
+
 ## 2026-12-04
 
 ```

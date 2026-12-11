@@ -1,43 +1,44 @@
 {
-  "aktualisiert_am": "2026-12-04",
+  "aktualisiert_am": "2026-12-11",
   "saison": "2026/27",
-  "hinweis_datenquelle": "api.openligadb.de sowie praktisch jede andere externe Domain (sport.sky.de, bundesliga.com, scfreiburg.com, wikipedia.org, kicker.de usw.) sind in dieser Ausfuehrungsumgebung per WebFetch vollstaendig gesperrt (DNS-Aufloesung schlaegt fehl) - alle Daten stammen daher ausschliesslich aus WebSearch-Recherchen (KI-zusammengefasste Suchergebnisse, teils widersprüchlich oder veraltet). Das 2:2 gegen RB Leipzig (29.11., 11. Spieltag) und der 2:1-Pokalsieg bei 1. FC Kaiserslautern (02.12., Achtelfinale) sind mehrfach quellenuebereinstimmend belegt, ebenso die Bundesliga-Tabellenspitze nach dem 11. Spieltag (Dortmund 24, Bayern 23, Freiburg 23 Punkte). Die genauen Tordifferenzen von Eintracht Frankfurt und FC Augsburg (Tabellenplaetze 7 und 8) sowie die exakten Anstosszeiten mehrerer anstehender Spiele liessen sich trotz mehrfacher Anfragen nicht verlaesslich ermitteln und wurden daher bewusst als 'nicht ermittelbar' statt geraten markiert.",
+  "hinweis_datenquelle": "api.openligadb.de sowie praktisch jede andere externe Domain (bundesliga.com, flashscore.de, getfootballnewsgermany.com, kicker.de direkt usw.) sind in dieser Ausführungsumgebung per WebFetch vollständig gesperrt (DNS-Auflösung schlägt fehl) - alle Daten stammen daher ausschließlich aus WebSearch-Recherchen (KI-zusammengefasste Suchergebnisse, teils widersprüchlich oder veraltet). Das 1:1 gegen TSG Hoffenheim (05.12., 12. Spieltag), der 2:1-Comeback-Sieg gegen Panathinaikos (10.12., Conference-League-Ligaphase) und die Bundesliga-Tabellenspitze nach dem 12. Spieltag (Dortmund 27, Bayern 26, Leverkusen 25, Freiburg 24) sind mehrfach quellenübereinstimmend belegt. Die exakten Anstoßzeiten/Tage mehrerer anstehender Spiele (Mainz 12./13.12., Köln und HSV im Januar) sowie die genaue Tordifferenz einiger Conference-League-Konkurrenten ließen sich trotz mehrfacher Anfragen nicht verlässlich ermitteln und wurden daher bewusst als 'nicht ermittelbar' statt geraten markiert.",
   "naechste_spiele": [
-    {"datum": "2026-12-05", "wettbewerb": "Bundesliga (12. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "TSG Hoffenheim", "hinweis": "Anstoß vorauss. 15:30 Uhr, Europa-Park Stadion - offizielle Anstoßzeit laut Bundesliga.com noch nicht final angesetzt"},
-    {"datum": "2026-12-10", "wettbewerb": "Conference League (Ligaphase, 5. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "Panathinaikos FC", "hinweis": "Heimspiel, Europa-Park Stadion, Anstoß vorauss. 18:45 Uhr"},
-    {"datum": "2026-12-13", "wettbewerb": "Bundesliga (13. Spieltag)", "heimteam": "1. FSV Mainz 05", "auswaertsteam": "SC Freiburg", "hinweis": "Auswärtsspiel in der Mewa Arena Mainz - genauer Wochentag (Fr./Sa./So., 11.-13.12.) und Anstoßzeit von der DFL noch nicht terminiert"},
+    {"datum": "2026-12-13", "wettbewerb": "Bundesliga (13. Spieltag)", "heimteam": "1. FSV Mainz 05", "auswaertsteam": "SC Freiburg", "hinweis": "Auswärtsspiel in der Mewa Arena Mainz - Quellen nennen abweichend Sa. 12.12. oder So. 13.12., exakte Anstoßzeit von der DFL noch nicht final angesetzt"},
     {"datum": "2026-12-17", "wettbewerb": "Conference League (Ligaphase, 6. Spieltag)", "heimteam": "FK Kauno Žalgiris", "auswaertsteam": "SC Freiburg", "hinweis": "Auswärtsspiel in Litauen, Anstoß vorauss. 21:00 Uhr"},
-    {"datum": "2026-12-19", "wettbewerb": "Bundesliga (14. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "VfB Stuttgart", "hinweis": "Heimspiel, Europa-Park Stadion - Quellen nennen abweichend Sa. 19.12. oder So. 20.12., exakte Anstoßzeit von der DFL noch nicht final angesetzt"}
+    {"datum": "2026-12-19", "wettbewerb": "Bundesliga (14. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "VfB Stuttgart", "hinweis": "Heimspiel, Europa-Park Stadion - Quellen nennen abweichend Sa. 19.12. oder So. 20.12., exakte Anstoßzeit von der DFL noch nicht final angesetzt - letztes Spiel vor der Winterpause"},
+    {"datum": "2027-01-09", "wettbewerb": "Bundesliga (15. Spieltag)", "heimteam": "1. FC Köln", "auswaertsteam": "SC Freiburg", "hinweis": "Erstes Spiel nach der Winterpause, Auswärtsspiel - Spieltag im Fenster 08.-10.01.2027, genauer Tag/Anstoßzeit von der DFL noch nicht final angesetzt"},
+    {"datum": "2027-01-13", "wettbewerb": "Bundesliga (16. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "Hamburger SV", "hinweis": "Heimspiel, Europa-Park Stadion - Spieltag im Fenster 12.-14.01.2027 (Dienstag-Donnerstag), genauer Tag/Anstoßzeit von der DFL noch nicht final angesetzt"}
   ],
   "bundesliga": {
     "status": "laeuft",
     "status_label": "Läuft",
-    "naechstes_spiel": "05.12.2026, vorauss. 15:30 Uhr, Heimspiel gegen TSG Hoffenheim (12. Spieltag)",
-    "tabellenplatz": 3,
-    "punkte": 23,
-    "spiele": 11,
+    "naechstes_spiel": "12./13.12.2026 (Termin unklar), Auswärtsspiel bei 1. FSV Mainz 05 (13. Spieltag)",
+    "tabellenplatz": 4,
+    "punkte": 24,
+    "spiele": 12,
     "siege": 7,
-    "unentschieden": 2,
+    "unentschieden": 3,
     "niederlagen": 2,
     "tordifferenz": 11,
     "tabellenausschnitt": [
-      {"platz": 1, "verein": "Borussia Dortmund", "spiele": 11, "tordifferenz": 9, "punkte": 24, "hervorheben": false},
-      {"platz": 2, "verein": "FC Bayern München", "spiele": 11, "tordifferenz": 20, "punkte": 23, "hervorheben": false},
-      {"platz": 3, "verein": "SC Freiburg", "spiele": 11, "tordifferenz": 11, "punkte": 23, "hervorheben": true},
-      {"platz": 4, "verein": "RB Leipzig", "spiele": 11, "tordifferenz": 18, "punkte": 22, "hervorheben": false},
-      {"platz": 5, "verein": "Bayer Leverkusen", "spiele": 11, "tordifferenz": 8, "punkte": 22, "hervorheben": false},
-      {"platz": 6, "verein": "SV Werder Bremen", "spiele": 11, "tordifferenz": 6, "punkte": 19, "hervorheben": false},
-      {"platz": 7, "verein": "Eintracht Frankfurt", "spiele": 11, "tordifferenz": null, "punkte": 16, "hervorheben": false},
-      {"platz": 8, "verein": "FC Augsburg", "spiele": 11, "tordifferenz": null, "punkte": 15, "hervorheben": false}
+      {"platz": 1, "verein": "Borussia Dortmund", "spiele": 12, "tordifferenz": 10, "punkte": 27, "hervorheben": false},
+      {"platz": 2, "verein": "FC Bayern München", "spiele": 12, "tordifferenz": 21, "punkte": 26, "hervorheben": false},
+      {"platz": 3, "verein": "Bayer Leverkusen", "spiele": 12, "tordifferenz": 10, "punkte": 25, "hervorheben": false},
+      {"platz": 4, "verein": "SC Freiburg", "spiele": 12, "tordifferenz": 11, "punkte": 24, "hervorheben": true},
+      {"platz": 5, "verein": "RB Leipzig", "spiele": 12, "tordifferenz": 16, "punkte": 22, "hervorheben": false},
+      {"platz": 6, "verein": "SV Werder Bremen", "spiele": 12, "tordifferenz": 5, "punkte": 19, "hervorheben": false},
+      {"platz": 7, "verein": "Eintracht Frankfurt", "spiele": 12, "tordifferenz": -3, "punkte": 19, "hervorheben": false},
+      {"platz": 8, "verein": "FC Augsburg", "spiele": 12, "tordifferenz": 8, "punkte": 18, "hervorheben": false},
+      {"platz": 9, "verein": "1. FSV Mainz 05", "spiele": 12, "tordifferenz": 0, "punkte": 16, "hervorheben": false}
     ],
-    "tabellenausschnitt_hinweis": "Nach dem 11. Spieltag liegen nur 2 Vereine vor Freiburg (Dortmund, Bayern); der Ausschnitt enthält deshalb statt 5+5 nur diese 2 sowie die 5 Vereine direkt hinter Freiburg. Die Tordifferenzen von Eintracht Frankfurt (Platz 7) und FC Augsburg (Platz 8) ließen sich diese Woche trotz mehrfacher Anfragen nicht verlässlich ermitteln und sind daher als null markiert statt geraten."
+    "tabellenausschnitt_hinweis": "Nach dem 12. Spieltag liegen nur 3 Vereine vor Freiburg (Dortmund, Bayern, Leverkusen); der Ausschnitt enthält deshalb statt 5+5 nur diese 3 sowie die 5 Vereine direkt hinter Freiburg (inkl. des kommenden Gegners Mainz 05 auf Platz 9)."
   },
   "letzte_ergebnisse": [
+    {"datum": "2026-12-05", "wettbewerb": "Bundesliga 2026/27 (12. Spieltag)", "heimteam": "SC Freiburg", "ergebnis": "1:1", "auswaertsteam": "TSG Hoffenheim"},
     {"datum": "2026-11-29", "wettbewerb": "Bundesliga 2026/27 (11. Spieltag)", "heimteam": "SC Freiburg", "ergebnis": "2:2", "auswaertsteam": "RB Leipzig"},
     {"datum": "2026-11-21", "wettbewerb": "Bundesliga 2026/27 (10. Spieltag)", "heimteam": "SV Elversberg", "ergebnis": "0:1", "auswaertsteam": "SC Freiburg"},
     {"datum": "2026-11-08", "wettbewerb": "Bundesliga 2026/27 (9. Spieltag)", "heimteam": "SC Freiburg", "ergebnis": "2:0", "auswaertsteam": "1. FC Union Berlin"},
-    {"datum": "2026-10-31", "wettbewerb": "Bundesliga 2026/27 (8. Spieltag)", "heimteam": "FC Augsburg", "ergebnis": "1:2", "auswaertsteam": "SC Freiburg"},
-    {"datum": "2026-10-25", "wettbewerb": "Bundesliga 2026/27 (7. Spieltag)", "heimteam": "SC Freiburg", "ergebnis": "1:3", "auswaertsteam": "FC Bayern München"}
+    {"datum": "2026-10-31", "wettbewerb": "Bundesliga 2026/27 (8. Spieltag)", "heimteam": "FC Augsburg", "ergebnis": "1:2", "auswaertsteam": "SC Freiburg"}
   ],
   "dfb_pokal": {
     "status": "viertelfinale_erreicht",
@@ -48,11 +49,11 @@
       {"runde": "2. Runde", "heimteam": "SC Freiburg", "ergebnis": "3:2", "auswaertsteam": "VfL Wolfsburg"},
       {"runde": "Achtelfinale", "heimteam": "1. FC Kaiserslautern", "ergebnis": "1:2", "auswaertsteam": "SC Freiburg"}
     ],
-    "hinweis": "Freiburg zog am 02.12.2026 durch ein 2:1 beim Zweitligisten 1. FC Kaiserslautern ins Viertelfinale ein (Tore: Suzuki, Matanović (Joker) für Freiburg, Kanaté für Kaiserslautern). Der Viertelfinal-Gegner wird erst bei der Auslosung am 13.12.2026 ermittelt."
+    "hinweis": "Seit dem Achtelfinalsieg in Kaiserslautern (02.12.) hat sich nichts Neues ergeben. Die Auslosung zum Viertelfinale findet erst am 13.12.2026 statt, also zwei Tage nach dieser Aktualisierung - der Gegner steht entsprechend noch nicht fest."
   },
   "conference_league": {
     "status": "ligaphase_laeuft",
-    "status_label": "Ligaphase läuft - 9 Punkte aus 4 Spielen",
+    "status_label": "Ligaphase läuft - 12 Punkte aus 5 Spielen",
     "qualifikationsweg": "Play-off-Teilnahme über die Bundesliga-Platzierung 2025/26 - erste Teilnahme des SC Freiburg an diesem Wettbewerb. Play-off-Gegner war Motherwell FC (Schottland): 3:1-Sieg im Hinspiel (auswärts), 4:1-Sieg im Rückspiel (daheim), Gesamtscore 7:2.",
     "termine": [
       {"phase": "Play-offs (gegen Motherwell FC, gewonnen 7:2 nach Hin- und Rückspiel)", "datum": "20. & 27.08.2026"},
@@ -60,62 +61,66 @@
       {"phase": "Ligaphase, 2. Spieltag: AS Monaco – SC Freiburg (3:0 verloren)", "datum": "22.10.2026"},
       {"phase": "Ligaphase, 3. Spieltag: Trabzonspor – SC Freiburg (0:1 gewonnen)", "datum": "05.11.2026"},
       {"phase": "Ligaphase, 4. Spieltag: SC Freiburg – FC Twente Enschede (2:1 gewonnen)", "datum": "26.11.2026"},
-      {"phase": "Ligaphase, 5. Spieltag: SC Freiburg – Panathinaikos FC", "datum": "10.12.2026"},
+      {"phase": "Ligaphase, 5. Spieltag: SC Freiburg – Panathinaikos FC (2:1 gewonnen, nach Rückstand gedreht)", "datum": "10.12.2026"},
       {"phase": "Ligaphase, 6. Spieltag: FK Kauno Žalgiris – SC Freiburg", "datum": "17.12.2026"}
     ],
     "tabellenausschnitt": [
-      {"platz": 4, "verein": "Ajax Amsterdam", "spiele": 4, "tordifferenz": null, "punkte": 9, "hervorheben": false},
-      {"platz": 5, "verein": "Panathinaikos FC", "spiele": 4, "tordifferenz": null, "punkte": 9, "hervorheben": false},
-      {"platz": 6, "verein": "FC Lugano", "spiele": 4, "tordifferenz": null, "punkte": 9, "hervorheben": false},
-      {"platz": 7, "verein": "FC Twente Enschede", "spiele": 4, "tordifferenz": null, "punkte": 9, "hervorheben": false},
-      {"platz": 8, "verein": "Trabzonspor", "spiele": 4, "tordifferenz": null, "punkte": 9, "hervorheben": false},
-      {"platz": null, "verein": "SC Freiburg", "spiele": 4, "tordifferenz": 0, "punkte": 9, "hervorheben": true}
+      {"platz": 1, "verein": "AS Monaco", "spiele": 5, "tordifferenz": null, "punkte": 13, "hervorheben": false},
+      {"platz": 2, "verein": "Sint-Truidense VV", "spiele": 5, "tordifferenz": null, "punkte": 13, "hervorheben": false},
+      {"platz": 3, "verein": "Trabzonspor", "spiele": 5, "tordifferenz": null, "punkte": 12, "hervorheben": false},
+      {"platz": 4, "verein": "SC Freiburg", "spiele": 5, "tordifferenz": null, "punkte": 12, "hervorheben": true},
+      {"platz": 5, "verein": "Brighton & Hove Albion", "spiele": 5, "tordifferenz": null, "punkte": 11, "hervorheben": false},
+      {"platz": 6, "verein": "Atalanta Bergamo", "spiele": 5, "tordifferenz": null, "punkte": 10, "hervorheben": false},
+      {"platz": 7, "verein": "FC Lugano", "spiele": 5, "tordifferenz": null, "punkte": 10, "hervorheben": false},
+      {"platz": 8, "verein": "Universitatea Craiova", "spiele": 5, "tordifferenz": null, "punkte": 10, "hervorheben": false},
+      {"platz": 9, "verein": "SK Brann", "spiele": 5, "tordifferenz": null, "punkte": 10, "hervorheben": false}
     ],
-    "tabellenausschnitt_hinweis": "Diese Woche fand kein Conference-League-Spiel statt (nächstes Spiel erst am 10.12. gegen Panathinaikos), daher entspricht der Tabellenausschnitt weiterhin dem Stand nach dem 4. Spieltag vom 26.11.2026: Freiburg bei 9 Punkten aus 4 Spielen, punktgleich mit Ajax Amsterdam, Panathinaikos, FC Lugano, FC Twente und Trabzonspor. Der exakte Tabellenplatz von Freiburg innerhalb dieser Punktgleichheit sowie die genauen Tordifferenzen der genannten Vereine ließen sich weiterhin nicht verlässlich ermitteln.",
+    "tabellenausschnitt_hinweis": "Nach dem 2:1-Comeback-Sieg gegen Panathinaikos (10.12.) ist Freiburg auf 12 Punkte gestiegen; einzelne Quellen nennen abweichend Platz 3 statt Platz 4 (unmittelbar nach Spielschluss, bevor alle Partien des Spieltags beendet waren). Die Tordifferenzen der hier gelisteten Vereine ließen sich trotz mehrfacher Anfragen nicht verlässlich ermitteln und wurden daher als null markiert statt geraten.",
     "ergebnisse": [
       {"runde": "Ligaphase, 1. Spieltag", "heimteam": "SC Freiburg", "ergebnis": "3:2", "auswaertsteam": "FK Jablonec"},
       {"runde": "Ligaphase, 2. Spieltag", "heimteam": "AS Monaco", "ergebnis": "3:0", "auswaertsteam": "SC Freiburg"},
       {"runde": "Ligaphase, 3. Spieltag", "heimteam": "Trabzonspor", "ergebnis": "0:1", "auswaertsteam": "SC Freiburg"},
-      {"runde": "Ligaphase, 4. Spieltag", "heimteam": "SC Freiburg", "ergebnis": "2:1", "auswaertsteam": "FC Twente Enschede"}
+      {"runde": "Ligaphase, 4. Spieltag", "heimteam": "SC Freiburg", "ergebnis": "2:1", "auswaertsteam": "FC Twente Enschede"},
+      {"runde": "Ligaphase, 5. Spieltag", "heimteam": "SC Freiburg", "ergebnis": "2:1", "auswaertsteam": "Panathinaikos FC"}
     ]
   },
   "news": [
     {
-      "titel": "Dramatisches 2:2 im Spitzenspiel gegen RB Leipzig",
-      "zusammenfassung": "Am 29.11.2026 (11. Spieltag) trennten sich SC Freiburg und RB Leipzig im Europa-Park Stadion 2:2. Igor Matanović brachte Freiburg per Kopf in Führung (11.), Maximilian Eggestein erhöhte per Foulelfmeter (43.). Christopher Nkunku verkürzte ebenfalls per Foulelfmeter (53.), Christoph Baumgartner glich in der Nachspielzeit (90.+3) aus. Freiburg bleibt mit dem Punkt Dritter der Tabelle, punktgleich mit dem FC Bayern und nur einen Zähler hinter Spitzenreiter Borussia Dortmund.",
-      "quelle_url": "https://www.news.de/sport/860228212/sc-freiburg-vs-rb-leipzig-am-29-11-2026-in-der-bundesliga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"
+      "titel": "Hoffenheim entführt einen Punkt aus Freiburg",
+      "zusammenfassung": "Am 05.12.2026 (12. Spieltag) trennten sich SC Freiburg und TSG Hoffenheim im Europa-Park Stadion 1:1. Vincenzo Grifo brachte Freiburg in der 26. Minute in Führung, Adam Daghim glich für die Krisen-TSG in der 37. Minute aus. Laut ZDF-Analyse vergab Freiburg trotz guter Chancen (Grifo, Matanović, Irié) den Sieg und zog dadurch nicht an Tabellenführer Bayern München vorbei, der am selben Spieltag punktgleich vorne blieb.",
+      "quelle_url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/sc-freiburg-tsg-hoffenheim-saison-2026-27-100.html"
     },
     {
-      "titel": "Matanović-Joker schießt Freiburg ins DFB-Pokal-Viertelfinale",
-      "zusammenfassung": "Am 02.12.2026 gewann Freiburg das Achtelfinale beim Zweitligisten 1. FC Kaiserslautern mit 2:1. Yuito Suzuki brachte Freiburg kurz vor der Pause in Führung, Ibrahim Kanaté glich für Lautern aus. Einwechselspieler Igor Matanović erzielte nach einem Grifo-Freistoß per Kopf den Siegtreffer (71. Minute); in der Schlussphase rettete Engelhardt auf der Linie. Freiburg trifft im Viertelfinale (Auslosung am 13.12.) auf einen der verbleibenden sieben Vereine.",
-      "quelle_url": "https://sport.sky.de/fussball/kaiserslautern-vs-freiburg/spielbericht/579066"
+      "titel": "Comeback-Sieg: Freiburg dreht Spiel gegen Panathinaikos",
+      "zusammenfassung": "Am 10.12.2026 lag Freiburg im Heimspiel der Conference-League-Ligaphase (5. Spieltag) gegen Panathinaikos Athen zur Pause durch ein Gegentor von Elmin Rastoder (32.) zurück. Nach der Pause drehten Matthias Ginter per Volleyabnahme nach einer Ecke (50.) und Igor Matanović nach Vorlage von Yannik Engelhardt (53.) die Partie zum 2:1-Sieg. Es war Freiburgs 15. Heimsieg in Serie in einem europäischen Wettbewerb; der Verein steht nun bei 12 Punkten aus 5 Spielen.",
+      "quelle_url": "https://www.ad-hoc-news.de/sport/ueberblick/sc-freiburg-dreht-panathinaikos-spiel-und-gewinnt-2-1/70663901"
     },
     {
-      "titel": "Dichtes Programm: Hoffenheim, Panathinaikos, Mainz, Kauno und Stuttgart binnen zwei Wochen",
-      "zusammenfassung": "Nach dem Pokalsieg in Kaiserslautern wartet auf Freiburg ein straffer Terminplan: Bundesliga-Heimspiel gegen TSG Hoffenheim (05.12.), Conference-League-Heimspiel gegen Panathinaikos (10.12.), Bundesliga-Auswärtsspiel bei Mainz 05 (um den 13.12.), Conference-League-Auswärtsspiel bei FK Kauno Žalgiris in Litauen (17.12.) und das Bundesliga-Heimspiel gegen VfB Stuttgart (um den 19./20.12.) vor der Winterpause.",
-      "quelle_url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12/sport-club-freiburg-vs-tsg-hoffenheim/lineup"
+      "titel": "Scherhant fällt mit Zehenverletzung bis Jahresende aus",
+      "zusammenfassung": "Trainer Julian Schuster bestätigte am 09.12.2026, dass Nationalspieler Derry Scherhant eine Zehenverletzung seit mehreren Wochen mit sich herumgetragen hat und Freiburg wohl bis zum Jahresende ohne ihn auskommen muss. Schuster zeigte sich gelassen und sieht Vincenzo Grifo als Lösung für die linke Angriffsseite.",
+      "quelle_url": "https://www.volksstimme.de/panorama/freiburg-wohl-bis-jahresende-ohne-nationalspieler-scherhant-4368772"
     },
     {
-      "titel": "DFB-Pokal-Viertelfinale: Auslosung am 13.12.2026",
-      "zusammenfassung": "Die Auslosung zum DFB-Pokal-Viertelfinale 2026/27 findet am Sonntag, 13.12.2026, statt (Übertragung ARD). Die vier Partien werden am 2./3. sowie 9./10. Februar 2027 ausgetragen. Freiburg ist als einer von acht verbliebenen Vereinen im Lostopf, Einschränkungen bei der Paarungsbildung gibt es nicht.",
-      "quelle_url": "https://www.dfb.de/news/detail/viertelfinale-im-dfb-pokal-hier-sind-die-spiele-live-zu-sehen-258094/"
+      "titel": "Dichtes Programm bis zur Winterpause: Mainz, Kauno und Stuttgart",
+      "zusammenfassung": "Nach den Spielen gegen Hoffenheim und Panathinaikos wartet auf Freiburg ein straffes restliches Jahresprogramm: Bundesliga-Auswärtsspiel bei 1. FSV Mainz 05 (um den 12./13.12.), Conference-League-Auswärtsspiel bei FK Kauno Žalgiris in Litauen (17.12.) und das Bundesliga-Heimspiel gegen VfB Stuttgart (um den 19./20.12.) als letztes Spiel vor der Winterpause. Die DFB-Pokal-Viertelfinal-Auslosung am 13.12. entscheidet zudem über den nächsten Pokalgegner.",
+      "quelle_url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/1-fsv-mainz-05-vs-sport-club-freiburg/news"
     }
   ],
   "experteneinschaetzungen": [
     {
-      "quelle": "news.de",
-      "einschaetzung": "Ordnet das 2:2 gegen Leipzig als Spitzenspiel der Verfolger ein: Zwei Tore Vorsprung, zwei verwandelte Foulelfmeter und ein Last-Minute-Ausgleich durch Baumgartner prägten die Partie. Freiburg bleibt dadurch in unmittelbarer Reichweite der Tabellenspitze, lässt aber zwei Punkte gegen einen direkten Konkurrenten liegen.",
-      "quelle_url": "https://www.news.de/sport/860228212/sc-freiburg-vs-rb-leipzig-am-29-11-2026-in-der-bundesliga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"
+      "quelle": "ZDF (Klaus Veltmann)",
+      "einschaetzung": "Ordnet das 1:1 gegen Hoffenheim als verpasste Chance ein: Freiburg habe trotz Führung und mehrerer guter Gelegenheiten nicht den Vorbeizug an der krisengeschüttelten TSG geschafft und bleibe dadurch hinter dem punktgleich führenden FC Bayern zurück.",
+      "quelle_url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/sc-freiburg-tsg-hoffenheim-saison-2026-27-100.html"
     },
     {
-      "quelle": "Schwarzwälder Bote",
-      "einschaetzung": "Beschreibt den Pokalsieg in Kaiserslautern als 'Finaltraum, der weiterlebt': Matanović und ein stabiler Defensivauftritt in der Schlussphase (Engelhardt klärt auf der Linie) hätten Freiburg trotz einer kämpferisch starken Lauterer Zweitligamannschaft ins Viertelfinale gebracht.",
-      "quelle_url": "https://www.schwarzwaelder-bote.de/sport/sc-freiburg/21-sieg-in-kaiserslautern-finaltraum-des-sc-freiburg-lebt-dank-matanovi-und-engelhardt-weiter-79809993.html"
+      "quelle": "t-online",
+      "einschaetzung": "Beschreibt den Panathinaikos-Sieg als 'Doppelschlag nach der Pause': Nach einem schwachen ersten Durchgang mit Rückstand habe Freiburg durch Ginter und Matanović binnen drei Minuten die Partie gedreht und damit die Serie europäischer Heimsiege auf 15 ausgebaut.",
+      "quelle_url": "https://www.t-online.de/sport/fussball/conference-league/id_101571836/conference-league-sc-freiburg-dreht-spiel-gegen-panathinaikos-und-jubelt.html"
     },
     {
-      "quelle": "baden.fm",
-      "einschaetzung": "Hebt hervor, dass der SC Freiburg mit dem Achtelfinalsieg in Kaiserslautern zum wiederholten Mal in dieser Saison auswärts beim Underdog seine Nerven behalten hat, und sieht den Verein auf einem guten Weg, in drei Wettbewerben gleichzeitig konkurrenzfähig zu bleiben.",
-      "quelle_url": "https://www.baden.fm/nachrichten/der-sc-freiburg-gewinnt-achtelfinale-in-kaiserslautern-4476701/"
+      "quelle": "Volksstimme (dpa)",
+      "einschaetzung": "Sieht den SC Freiburg weiterhin als 'leisen Herausforderer' im Titelkampf, der Bayern und Dortmund unter Druck setzt, ohne selbst offen über die Tabelle zu sprechen - trotz der Ausfälle wie Scherhant bleibe der Kader in drei Wettbewerben konkurrenzfähig.",
+      "quelle_url": "https://www.volksstimme.de/panorama/sc-freiburg-der-leise-herausforderer-im-titelkampf-4360681"
     }
   ]
 }
