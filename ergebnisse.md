@@ -1,5 +1,42 @@
 # SC Freiburg – Ergebnisverlauf
 
+## 2026-12-18
+
+```
+Naechste 5 Spiele:
+2026-12-19 - Bundesliga (14. Spieltag) - SC Freiburg vs. VfB Stuttgart
+2027-01-09 - Bundesliga (15. Spieltag) - 1. FC Köln vs. SC Freiburg
+2027-01-13 - Bundesliga (16. Spieltag) - SC Freiburg vs. Hamburger SV
+2027-01-16 - Bundesliga (17. Spieltag) - Borussia Dortmund vs. SC Freiburg
+2027-01-22 - Bundesliga (18. Spieltag) - SV Werder Bremen vs. SC Freiburg
+
+Bundesliga: Läuft, naechstes Spiel 19./20.12.2026 (Termin unklar), Heimspiel gegen VfB Stuttgart (14. Spieltag) - letztes Spiel vor der Winterpause. Tabellenplatz 3, 27 Punkte aus 13 Spielen (8S/3U/2N), Tordifferenz +14.
+
+Letzte Ergebnisse:
+- 13.12.2026 (13. Spieltag): 1. FSV Mainz 05 1:4 SC Freiburg
+- 05.12.2026 (12. Spieltag): SC Freiburg 1:1 TSG Hoffenheim
+- 29.11.2026 (11. Spieltag): SC Freiburg 2:2 RB Leipzig
+- 21.11.2026 (10. Spieltag): SV Elversberg 0:1 SC Freiburg
+- 08.11.2026 (9. Spieltag): SC Freiburg 2:0 1. FC Union Berlin
+
+DFB-Pokal: Viertelfinale ausgelost - Gegner Eintracht Frankfurt - Termin 2./3. oder 9./10. Februar 2027, Heimrecht noch nicht final bestaetigt
+
+Conference League: Ligaphase als Tabellenzweiter abgeschlossen - direkt im Achtelfinale - 3:0-Auswaertssieg bei Kauno Zalgiris (17.12., Tore Ginter, Grifo, Rosenfelder), 15 Punkte aus 6 Spielen, Achtelfinal-Auslosung am 26.02.2027
+
+News der Woche:
+- 4:1-Kantersieg in Mainz (13.12.): Matanović-Doppelpack (8., 35.) dreht fruehen Rueckstand, Beste (79.) und Suzuki (86.) legen nach - 11. Pflichtspiel in Serie ungeschlagen
+- Ligaphase als Tabellenzweiter beendet: 3:0 bei Kauno Zalgiris sichert direkten Einzug ins CL-Achtelfinale ohne Play-off-Umweg
+- DFB-Pokal-Auslosung (13.12.): Viertelfinale gegen Eintracht Frankfurt, Termin Anfang/Mitte Februar 2027
+- Matthias Ginter spielt trotz "mueder Beine" in Mainz durch - Schuster vertraut dem Routinier auch unter hoher Belastung
+
+Experteneinschaetzungen:
+- Sport1: Sieht Freiburg nach dem 13. Spieltag auf Platz 3, nur 3 Punkte hinter Spitzenreiter Dortmund und vor dem FC Bayern
+- ligainsider: Wertet Ginters Einsatz trotz Belastung als Beleg fuer Schusters Vertrauen in die erfahrenen Stammkraefte
+- bulinews (Ivan Littlewood): Beschreibt Freiburg als "echten Bundesliga-Konkurrenten im Entstehen", getragen von erfahrenen Spielern wie Rekord-Kapitaen Christian Guenter
+
+Hinweis: api.openligadb.de sowie praktisch alle anderen externen Domains (sportschau.de, news.de, volksstimme.de, bundesliga.com direkt) bleiben per WebFetch vollstaendig gesperrt (DNS-Aufloesung schlaegt fehl). Alle Daten stammen aus WebSearch-Recherchen. Das exakte Datum des Mainz-Spiels (11./12./13.12.), der genaue Spieltag gegen Stuttgart (19./20.12.) sowie das Heimrecht im Pokal-Viertelfinale gegen Frankfurt liessen sich trotz mehrfacher Anfragen nicht zweifelsfrei bestaetigen. Mehrere Tordifferenzen der Conference-League-Konkurrenten (ausser Monaco und Freiburg) waren nicht verlaesslich ermittelbar und wurden als null markiert statt geraten.
+```
+
 ## 2026-12-11
 
 ```
