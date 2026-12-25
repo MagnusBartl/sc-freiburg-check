@@ -1,54 +1,52 @@
 {
-  "aktualisiert_am": "2026-12-18",
+  "aktualisiert_am": "2026-12-25",
   "saison": "2026/27",
-  "hinweis_datenquelle": "api.openligadb.de sowie praktisch jede andere externe Domain (sportschau.de, news.de, volksstimme.de, bundesliga.com direkt usw.) sind in dieser Ausführungsumgebung per WebFetch weiterhin vollständig gesperrt (DNS-Auflösung schlägt fehl) - alle Daten stammen daher ausschließlich aus WebSearch-Recherchen (KI-zusammengefasste Suchergebnisse, teils widersprüchlich oder veraltet). Mehrfach quellenübereinstimmend belegt sind: der 4:1-Auswärtssieg in Mainz (13. Spieltag), der 3:0-Erfolg bei Kauno Žalgiris mit direktem Einzug ins Conference-League-Achtelfinale als Tabellenzweiter, die DFB-Pokal-Auslosung (Viertelfinale gegen Eintracht Frankfurt) sowie die Bundesliga-Tabellenspitze (Dortmund 30, Leverkusen 28, Freiburg 27, Bayern 26, Leipzig 22). Nicht zweifelsfrei zu klären waren: das exakte Datum des Mainz-Spiels (Quellen nennen 11., 12. oder 13.12.), der genaue Spieltag von Freiburg-Stuttgart (19. oder 20.12.), das Heimrecht im DFB-Pokal-Viertelfinale gegen Frankfurt sowie die Tordifferenzen mehrerer Conference-League-Konkurrenten.",
+  "hinweis_datenquelle": "api.openligadb.de sowie praktisch jede andere externe Domain (kicker.de, sportschau.de, news.de usw.) sind in dieser Ausführungsumgebung per WebFetch weiterhin vollständig gesperrt (DNS-Auflösung schlägt fehl) - alle Daten stammen daher ausschließlich aus WebSearch-Recherchen (KI-zusammengefasste Suchergebnisse, teils widersprüchlich oder veraltet). Mehrfach quellenübereinstimmend belegt sind: der späte 2:1-Heimsieg gegen den VfB Stuttgart am 14. Spieltag (Winterpause-Überwinterung auf Tabellenplatz 2), die Bundesliga-Tabellenspitze (Leverkusen 31, Freiburg 30, Dortmund 30, Bayern 29, Leipzig 25, Frankfurt 20 Punkte) sowie der terminierte DFB-Pokal-Viertelfinaltermin gegen Eintracht Frankfurt am 2./3.02.2027. Nicht zweifelsfrei zu klären waren: die genauen Tabellenwerte ab Platz 7 (widersprüchliche Angaben zu Werder Bremen/SV Elversberg), das Heimrecht im DFB-Pokal-Viertelfinale sowie der Gegner im Conference-League-Achtelfinale (Auslosung erst am 26.02.2027).",
   "naechste_spiele": [
-    {"datum": "2026-12-19", "wettbewerb": "Bundesliga (14. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "VfB Stuttgart", "hinweis": "Heimspiel, Europa-Park Stadion - Quellen nennen abweichend Sa. 19.12. oder So. 20.12., exakte Anstoßzeit von der DFL noch nicht final bestätigt - letztes Spiel vor der Winterpause"},
     {"datum": "2027-01-09", "wettbewerb": "Bundesliga (15. Spieltag)", "heimteam": "1. FC Köln", "auswaertsteam": "SC Freiburg", "hinweis": "Erstes Spiel nach der Winterpause, Auswärtsspiel im RheinEnergieSTADION, Anstoß vorauss. 15:30 Uhr"},
-    {"datum": "2027-01-13", "wettbewerb": "Bundesliga (16. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "Hamburger SV", "hinweis": "Heimspiel, Europa-Park Stadion - Spieltag im Fenster 12.-14.01.2027, genauer Tag/Anstoßzeit von der DFL noch nicht final angesetzt"},
+    {"datum": "2027-01-13", "wettbewerb": "Bundesliga (16. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "Hamburger SV", "hinweis": "Heimspiel, Europa-Park Stadion, Anstoß vorauss. 20:30 Uhr (Mittwochsspieltag)"},
     {"datum": "2027-01-16", "wettbewerb": "Bundesliga (17. Spieltag)", "heimteam": "Borussia Dortmund", "auswaertsteam": "SC Freiburg", "hinweis": "Auswärtsspiel im Signal Iduna Park, Anstoß vorauss. 15:30 Uhr"},
-    {"datum": "2027-01-22", "wettbewerb": "Bundesliga (18. Spieltag)", "heimteam": "SV Werder Bremen", "auswaertsteam": "SC Freiburg", "hinweis": "Auswärtsspiel - Quellen nennen abweichend Fr. 22.01. oder Sa. 23.01., exakter Tag von der DFL noch nicht final bestätigt"}
+    {"datum": "2027-01-23", "wettbewerb": "Bundesliga (18. Spieltag)", "heimteam": "SV Werder Bremen", "auswaertsteam": "SC Freiburg", "hinweis": "Auswärtsspiel, Anstoß vorauss. 15:30 Uhr"},
+    {"datum": "2027-01-30", "wettbewerb": "Bundesliga (19. Spieltag)", "heimteam": "SC Freiburg", "auswaertsteam": "SC Paderborn 07", "hinweis": "Heimspiel, Europa-Park Stadion, Anstoß 15:30 Uhr - Rückrundenauftakt"}
   ],
   "bundesliga": {
     "status": "laeuft",
     "status_label": "Läuft",
-    "naechstes_spiel": "19./20.12.2026 (Termin unklar), Heimspiel gegen VfB Stuttgart (14. Spieltag) - letztes Spiel vor der Winterpause",
-    "tabellenplatz": 3,
-    "punkte": 27,
-    "spiele": 13,
-    "siege": 8,
+    "naechstes_spiel": "09.01.2027, Auswärtsspiel bei 1. FC Köln (15. Spieltag) - erstes Spiel nach der Winterpause",
+    "tabellenplatz": 2,
+    "punkte": 30,
+    "spiele": 14,
+    "siege": 9,
     "unentschieden": 3,
     "niederlagen": 2,
-    "tordifferenz": 14,
+    "tordifferenz": 15,
     "tabellenausschnitt": [
-      {"platz": 1, "verein": "Borussia Dortmund", "spiele": 13, "tordifferenz": 12, "punkte": 30, "hervorheben": false},
-      {"platz": 2, "verein": "Bayer Leverkusen", "spiele": 13, "tordifferenz": 13, "punkte": 28, "hervorheben": false},
-      {"platz": 3, "verein": "SC Freiburg", "spiele": 13, "tordifferenz": 14, "punkte": 27, "hervorheben": true},
-      {"platz": 4, "verein": "FC Bayern München", "spiele": 13, "tordifferenz": 19, "punkte": 26, "hervorheben": false},
-      {"platz": 5, "verein": "RB Leipzig", "spiele": 13, "tordifferenz": 13, "punkte": 22, "hervorheben": false},
-      {"platz": 6, "verein": "Eintracht Frankfurt", "spiele": 13, "tordifferenz": -3, "punkte": 20, "hervorheben": false},
-      {"platz": 7, "verein": "SV Werder Bremen", "spiele": 13, "tordifferenz": 2, "punkte": 19, "hervorheben": false},
-      {"platz": 8, "verein": "SV Elversberg", "spiele": 13, "tordifferenz": -1, "punkte": 19, "hervorheben": false}
+      {"platz": 1, "verein": "Bayer Leverkusen", "spiele": 14, "tordifferenz": 16, "punkte": 31, "hervorheben": false},
+      {"platz": 2, "verein": "SC Freiburg", "spiele": 14, "tordifferenz": 15, "punkte": 30, "hervorheben": true},
+      {"platz": 3, "verein": "Borussia Dortmund", "spiele": 14, "tordifferenz": 10, "punkte": 30, "hervorheben": false},
+      {"platz": 4, "verein": "FC Bayern München", "spiele": 14, "tordifferenz": 21, "punkte": 29, "hervorheben": false},
+      {"platz": 5, "verein": "RB Leipzig", "spiele": 14, "tordifferenz": 15, "punkte": 25, "hervorheben": false},
+      {"platz": 6, "verein": "Eintracht Frankfurt", "spiele": 14, "tordifferenz": -6, "punkte": 20, "hervorheben": false}
     ],
-    "tabellenausschnitt_hinweis": "Nach dem 13. Spieltag liegen nur 2 Vereine vor Freiburg (Borussia Dortmund, Bayer Leverkusen); der Ausschnitt enthält deshalb diese 2 sowie die 5 Vereine direkt hinter Freiburg (inkl. FC Bayern auf Platz 4)."
+    "tabellenausschnitt_hinweis": "Nach dem 14. Spieltag liegt nur Bayer Leverkusen vor Freiburg; der Ausschnitt enthält deshalb diesen sowie die 4 Vereine direkt hinter Freiburg (Dortmund, Bayern, Leipzig, Frankfurt). Die Werte ab Platz 7 waren in den recherchierten Quellen widersprüchlich (z.B. Werder Bremen oder SV Elversberg je nach Quelle mit teils abweichenden Spielanzahlen) und wurden deshalb nicht aufgenommen, um keine Zahlen zu erfinden."
   },
   "letzte_ergebnisse": [
+    {"datum": "2026-12-20", "wettbewerb": "Bundesliga 2026/27 (14. Spieltag)", "heimteam": "SC Freiburg", "ergebnis": "2:1", "auswaertsteam": "VfB Stuttgart"},
     {"datum": "2026-12-13", "wettbewerb": "Bundesliga 2026/27 (13. Spieltag)", "heimteam": "1. FSV Mainz 05", "ergebnis": "1:4", "auswaertsteam": "SC Freiburg"},
     {"datum": "2026-12-05", "wettbewerb": "Bundesliga 2026/27 (12. Spieltag)", "heimteam": "SC Freiburg", "ergebnis": "1:1", "auswaertsteam": "TSG Hoffenheim"},
     {"datum": "2026-11-29", "wettbewerb": "Bundesliga 2026/27 (11. Spieltag)", "heimteam": "SC Freiburg", "ergebnis": "2:2", "auswaertsteam": "RB Leipzig"},
-    {"datum": "2026-11-21", "wettbewerb": "Bundesliga 2026/27 (10. Spieltag)", "heimteam": "SV Elversberg", "ergebnis": "0:1", "auswaertsteam": "SC Freiburg"},
-    {"datum": "2026-11-08", "wettbewerb": "Bundesliga 2026/27 (9. Spieltag)", "heimteam": "SC Freiburg", "ergebnis": "2:0", "auswaertsteam": "1. FC Union Berlin"}
+    {"datum": "2026-11-21", "wettbewerb": "Bundesliga 2026/27 (10. Spieltag)", "heimteam": "SV Elversberg", "ergebnis": "0:1", "auswaertsteam": "SC Freiburg"}
   ],
   "dfb_pokal": {
-    "status": "viertelfinale_ausgelost",
-    "status_label": "Viertelfinale ausgelost - Gegner Eintracht Frankfurt",
-    "naechste_runde": {"runde": "Viertelfinale", "datum": "2./3. oder 9./10. Februar 2027 (genauer Ansetzungstag von der DFB noch nicht final bestätigt)", "gegner": "Eintracht Frankfurt", "ort": "Offizielles Heimrecht konnte trotz mehrfacher Recherche nicht zweifelsfrei bestätigt werden - schwache Indizien (Auflistung als 'Eintracht Frankfurt vs. Sport-Club Freiburg') deuten auf ein Auswärtsspiel Freiburgs hin"},
+    "status": "viertelfinale_terminiert",
+    "status_label": "Viertelfinale terminiert - Gegner Eintracht Frankfurt",
+    "naechste_runde": {"runde": "Viertelfinale", "datum": "2./3. Februar 2027 (laut DFB-Terminierung, einer der Termine ab 20:45 Uhr live in ARD und bei Sky)", "gegner": "Eintracht Frankfurt", "ort": "Heimrecht trotz Recherche nicht zweifelsfrei bestätigt - DFB-Meldungen nennen Frankfurt zuerst, was auf ein Heimspiel der Eintracht hindeuten könnte, dies ist aber nur eine Vermutung"},
     "ergebnisse": [
       {"runde": "1. Runde", "heimteam": "Fortuna Düsseldorf", "ergebnis": "1:5", "auswaertsteam": "SC Freiburg"},
       {"runde": "2. Runde", "heimteam": "SC Freiburg", "ergebnis": "3:2", "auswaertsteam": "VfL Wolfsburg"},
       {"runde": "Achtelfinale", "heimteam": "1. FC Kaiserslautern", "ergebnis": "1:2", "auswaertsteam": "SC Freiburg"}
     ],
-    "hinweis": "Die Auslosung zum Viertelfinale fand am 13.12.2026 in der ARD-Sportschau statt: Freiburg trifft auf Eintracht Frankfurt. Die Partie findet am 2./3. oder 9./10. Februar 2027 statt - der genaue Ansetzungstag und das Heimrecht standen zum Zeitpunkt dieser Aktualisierung laut den recherchierten Quellen noch nicht zweifelsfrei fest."
+    "hinweis": "Die Viertelfinal-Partie gegen Eintracht Frankfurt wurde für den 2./3. Februar 2027 terminiert. Der exakte Ansetzungstag, die Uhrzeit und das Heimrecht ließen sich trotz mehrfacher Recherche nicht zweifelsfrei klären."
   },
   "conference_league": {
     "status": "achtelfinale_direkt_qualifiziert",
@@ -73,7 +71,7 @@
       {"platz": 6, "verein": "Brighton & Hove Albion", "spiele": 6, "tordifferenz": null, "punkte": 12, "hervorheben": false},
       {"platz": 7, "verein": "Trabzonspor", "spiele": 6, "tordifferenz": null, "punkte": 12, "hervorheben": false}
     ],
-    "tabellenausschnitt_hinweis": "Nach dem 6. und letzten Ligaphasen-Spieltag liegt nur ein Verein vor Freiburg (AS Monaco); der Ausschnitt enthält deshalb diesen sowie die 5 Vereine direkt hinter Freiburg. Die Tordifferenzen der Konkurrenten (außer Monaco) ließen sich trotz mehrfacher Anfragen nicht verlässlich ermitteln und wurden daher als null markiert statt geraten.",
+    "tabellenausschnitt_hinweis": "Die Ligaphase ist nach dem 6. und letzten Spieltag abgeschlossen; Freiburg beendete sie als Tabellenzweiter hinter AS Monaco. Der Achtelfinal-Gegner steht erst nach der Auslosung am 26.02.2027 fest. Die Tordifferenzen der Konkurrenten (außer Monaco) ließen sich trotz mehrfacher Anfragen nicht verlässlich ermitteln und wurden daher als null markiert statt geraten.",
     "ergebnisse": [
       {"runde": "Ligaphase, 1. Spieltag", "heimteam": "SC Freiburg", "ergebnis": "3:2", "auswaertsteam": "FK Jablonec"},
       {"runde": "Ligaphase, 2. Spieltag", "heimteam": "AS Monaco", "ergebnis": "3:0", "auswaertsteam": "SC Freiburg"},
@@ -85,41 +83,41 @@
   },
   "news": [
     {
-      "titel": "Matanović-Doppelpack: Freiburg zerlegt Mainz mit 4:1",
-      "zusammenfassung": "Im 13. Bundesliga-Spieltag (um den 11.-13.12.2026) gewann Freiburg auswärts bei 1. FSV Mainz 05 mit 4:1. Nach frühem Rückstand durch Ransford Königsdörffer (1.) drehte Igor Matanović mit einem Doppelpack (8., 35.) die Partie, Niklas Beste (79., Freistoß) und Yuito Suzuki (86.) legten nach. Freiburg bleibt damit im elften Pflichtspiel in Serie ungeschlagen und klettert auf Tabellenplatz 3.",
-      "quelle_url": "https://www.ligainsider.de/1-fsv-mainz-05/17/matanovic-bestraft-harmlose-mainzer-422124/"
+      "titel": "Last-Minute-Drama: Freiburg schlägt Stuttgart und überwintert auf Platz zwei",
+      "zusammenfassung": "Am 14. Spieltag (20.12.2026) gewann Freiburg zu Hause gegen den VfB Stuttgart mit 2:1. Yuito Suzuki brachte den SC in der 16. Minute in Führung, Maximilian Mittelstädt glich für Stuttgart aus (48.), ehe Joker Keisuke Goto in der 94. Minute den umjubelten Siegtreffer erzielte. Freiburg geht damit mit 30 Punkten als Tabellenzweiter - nur einen Zähler hinter Spitzenreiter Bayer Leverkusen - in die Winterpause.",
+      "quelle_url": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html"
     },
     {
-      "titel": "Ligaphase als Tabellenzweiter beendet: Freiburg direkt im CL-Achtelfinale",
-      "zusammenfassung": "Am 17.12.2026 gewann Freiburg das letzte Ligaphasen-Spiel der Conference League 3:0 bei FK Kauno Žalgiris in Litauen (Tore: Ginter, Grifo, Rosenfelder). Damit beendet der SC die Ligaphase mit 15 Punkten aus 6 Spielen als Tabellenzweiter hinter AS Monaco und zieht ohne Umweg über die K.o.-Play-offs direkt ins Achtelfinale ein.",
-      "quelle_url": "https://www.archysport.com/2026/12/sc-freiburg-reach-conference-league-last-16-with-3-0-win-at-kauno-zalgiris/"
+      "titel": "Nationalspieler Scherhant fällt mit Zehenverletzung bis Jahresende aus",
+      "zusammenfassung": "Offensivspieler Derry Scherhant laboriert an einer Zehenverletzung und wird laut Trainer Julian Schuster im Kalenderjahr 2026 nicht mehr zum Einsatz kommen. Er verpasste bereits das 1:1 gegen Hoffenheim sowie das Pokal-Achtelfinale in Kaiserslautern; eine Rückkehr wird erst im neuen Jahr erwartet.",
+      "quelle_url": "https://www.volksstimme.de/panorama/freiburg-wohl-bis-jahresende-ohne-nationalspieler-scherhant-4368772"
     },
     {
-      "titel": "DFB-Pokal-Auslosung: Freiburg trifft im Viertelfinale auf Eintracht Frankfurt",
-      "zusammenfassung": "Bei der Viertelfinal-Auslosung am 13.12.2026 in der ARD-Sportschau wurde dem SC Freiburg mit Eintracht Frankfurt ein prominenter Gegner zugelost. Die Partie soll am 2./3. oder 9./10. Februar 2027 stattfinden; der genaue Tag sowie das Heimrecht stehen noch aus.",
-      "quelle_url": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/dfb-pokal-auslosung-eintracht-gegen-starke-freiburger-lilien-empfangen-leipzig-v1,pokal-auslosung-122.html"
+      "titel": "Junges Eigengewächs Philipp Treu feiert Nationalmannschaftsdebüt",
+      "zusammenfassung": "Freiburgs Philipp Treu gab im Dezember sein Debüt in der deutschen Nationalmannschaft - ein weiteres Zeichen für die Qualität der Freiburger Nachwuchsarbeit in einer ohnehin starken Saison des Sport-Clubs.",
+      "quelle_url": "https://www.bundesliga.com/en/bundesliga/news/how-come-freiburg-are-so-good-this-season-schuster-matanovic-scherhant-40412"
     },
     {
-      "titel": "Schuster vertraut Ginter trotz 'müder Beine'",
-      "zusammenfassung": "Nach dem dichten Programm der vergangenen Wochen (Hoffenheim, Panathinaikos, Mainz) spürte Innenverteidiger Matthias Ginter nach eigener Aussage schon im Aufwärmen schwere Beine, spielte beim 4:1 in Mainz aber dennoch durch. Trainer Julian Schuster zeigte sich überzeugt, dass sich der Routinier auch unter hoher Belastung auf seine Leistung verlassen kann.",
-      "quelle_url": "https://www.ligainsider.de/matthias-ginter_1835/schuster-vertraut-ginter-auch-mit-mueden-beinen-422130/"
+      "titel": "DFB-Pokal-Viertelfinale gegen Eintracht Frankfurt terminiert",
+      "zusammenfassung": "Der DFB hat die Viertelfinalspiele zeitgenau angesetzt: Die Partie SC Freiburg gegen Eintracht Frankfurt findet am 2. oder 3. Februar 2027 statt, einer der Termine wird live in ARD und bei Sky übertragen. Das genaue Heimrecht ist in den verfügbaren Quellen nicht abschließend geklärt.",
+      "quelle_url": "https://www.dfb.de/news/viertelfinale-zeitgenau-angesetzt-drei-spiele-im-free-tv/"
     }
   ],
   "experteneinschaetzungen": [
     {
-      "quelle": "Sport1 (Tabellen-Analyse nach dem 13. Spieltag)",
-      "einschaetzung": "Sieht Freiburg nach dem Kantersieg in Mainz auf Platz 3 der Bundesliga und damit nur drei Punkte hinter Spitzenreiter Dortmund - der SC mischt damit weiterhin im engen Rennen an der Tabellenspitze mit, noch vor dem FC Bayern.",
-      "quelle_url": "https://www.sport1.de/daten/fussball/bundesliga/live-ticker/opta_2653289/tabelle"
+      "quelle": "t-online",
+      "einschaetzung": "Bewertet den zweiten Tabellenplatz von Freiburg nach dem Stuttgart-Sieg nicht als Überraschung, sondern als logische Konsequenz einer konstant starken Hinrunde - der SC gehört damit fest zur Spitzengruppe der Liga.",
+      "quelle_url": "https://www.t-online.de/sport/fussball/bundesliga/id_101587348/sc-freiburg-warum-platz-zwei-in-der-bundesliga-keine-ueberraschung-ist.html"
     },
     {
-      "quelle": "ligainsider",
-      "einschaetzung": "Ordnet Matthias Ginters Auftritt in Mainz trotz spürbarer Belastung als Beleg für Trainer Schusters Vertrauen in seine erfahrenen Stammkräfte ein - eine Schonung des Innenverteidigers vor dem Stuttgart-Spiel sei daraus nicht zwingend abzuleiten.",
-      "quelle_url": "https://www.ligainsider.de/matthias-ginter_1835/schuster-vertraut-ginter-auch-mit-mueden-beinen-422130/"
+      "quelle": "ran.de (Joyn)",
+      "einschaetzung": "Sieht den SC Freiburg bereit für den 'großen Wurf' in dieser Saison, warnt aber vor der schmalen Kaderbreite: Fallen zwei oder drei Schlüsselspieler gleichzeitig aus, könnte es für den Europapokal-Ambitionierten eng werden.",
+      "quelle_url": "https://ran.joyn.de/sports/fussball/bundesliga/sc-freiburg-bereit-fuer-den-grossen-wurf-diese-achterbahn-kennt-nur-eine-richtung-ein-kommentar-236307"
     },
     {
-      "quelle": "bulinews (Ivan Littlewood)",
-      "einschaetzung": "Beschreibt den SC Freiburg als 'echten Bundesliga-Konkurrenten im Entstehen' - die Basis dafür seien erfahrene Stammspieler wie Rekord-Kapitän Christian Günter, auf denen Trainer Schuster die aktuelle Erfolgsserie in drei Wettbewerben aufbaue.",
-      "quelle_url": "https://bulinews.com/genuine-bundesliga-contender-emerging-the-black-forest"
+      "quelle": "Schwäbische Zeitung",
+      "einschaetzung": "Zieht nach der Hinrunde ein euphorisches Fazit: Der SC Freiburg sei nach seinem 'Fabel-Halbjahr' in allen drei Wettbewerben ein Gewinner und könne mit Vertrauen in die Rückrunde gehen, sobald verletzte Schlüsselspieler wie Matanović zurückkehren.",
+      "quelle_url": "https://www.schwaebische.de/regional/baden-wuerttemberg/wow-das-ist-top-die-gesichter-des-freiburger-hoehenflugs-5104223"
     }
   ]
 }

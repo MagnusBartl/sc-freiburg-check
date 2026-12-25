@@ -1,5 +1,42 @@
 # SC Freiburg – Ergebnisverlauf
 
+## 2026-12-25
+
+```
+Naechste 5 Spiele:
+2027-01-09 - Bundesliga (15. Spieltag) - 1. FC Köln vs. SC Freiburg
+2027-01-13 - Bundesliga (16. Spieltag) - SC Freiburg vs. Hamburger SV
+2027-01-16 - Bundesliga (17. Spieltag) - Borussia Dortmund vs. SC Freiburg
+2027-01-23 - Bundesliga (18. Spieltag) - SV Werder Bremen vs. SC Freiburg
+2027-01-30 - Bundesliga (19. Spieltag) - SC Freiburg vs. SC Paderborn 07
+
+Bundesliga: Läuft, naechstes Spiel 09.01.2027, Auswaertsspiel bei 1. FC Koeln (15. Spieltag) - erstes Spiel nach der Winterpause. Tabellenplatz 2, 30 Punkte aus 14 Spielen (9S/3U/2N), Tordifferenz +15.
+
+Letzte Ergebnisse:
+- 20.12.2026 (14. Spieltag): SC Freiburg 2:1 VfB Stuttgart
+- 13.12.2026 (13. Spieltag): 1. FSV Mainz 05 1:4 SC Freiburg
+- 05.12.2026 (12. Spieltag): SC Freiburg 1:1 TSG Hoffenheim
+- 29.11.2026 (11. Spieltag): SC Freiburg 2:2 RB Leipzig
+- 21.11.2026 (10. Spieltag): SV Elversberg 0:1 SC Freiburg
+
+DFB-Pokal: Viertelfinale terminiert - Gegner Eintracht Frankfurt - Termin 2./3. Februar 2027, Heimrecht nicht zweifelsfrei bestaetigt
+
+Conference League: Ligaphase als Tabellenzweiter abgeschlossen - direkt im Achtelfinale - Achtelfinal-Auslosung am 26.02.2027, Spieltermine 11./18.03.2027, Gegner noch offen
+
+News der Woche:
+- Last-Minute-Drama: 2:1-Heimsieg gegen Stuttgart (20.12., Suzuki 16., Ausgleich Mittelstaedt 48., Siegtreffer Goto 94.) - Freiburg ueberwintert auf Platz 2, nur 1 Punkt hinter Leverkusen
+- Nationalspieler Derry Scherhant faellt mit Zehenverletzung bis Jahresende aus, verpasste bereits Hoffenheim und das Pokal-Achtelfinale
+- Philipp Treu feiert sein Debuet in der deutschen Nationalmannschaft
+- DFB-Pokal-Viertelfinale gegen Eintracht Frankfurt fuer den 2./3. Februar 2027 terminiert, Heimrecht noch offen
+
+Experteneinschaetzungen:
+- t-online: Platz 2 nach dem Stuttgart-Sieg ist keine Ueberraschung, sondern logische Konsequenz einer starken Hinrunde
+- ran.de (Joyn): Sieht Freiburg bereit fuer den "grossen Wurf", warnt aber vor duenner Kaderbreite bei mehreren gleichzeitigen Ausfaellen
+- Schwaebische Zeitung: Zieht ein euphorisches Hinrunden-Fazit ("Fabel-Halbjahr" in allen drei Wettbewerben), sobald verletzte Schluesselspieler wie Matanović zurueckkehren
+
+Hinweis: api.openligadb.de sowie praktisch alle anderen externen Domains (kicker.de, sportschau.de, news.de usw.) bleiben per WebFetch vollstaendig gesperrt (DNS-Aufloesung schlaegt fehl). Alle Daten stammen aus WebSearch-Recherchen. Die exakten Tabellenwerte ab Platz 7 der Bundesliga (Werder Bremen/SV Elversberg je nach Quelle widerspruechlich), das Heimrecht im DFB-Pokal-Viertelfinale sowie der Conference-League-Achtelfinalgegner (Auslosung erst 26.02.2027) liessen sich trotz mehrfacher Anfragen nicht zweifelsfrei bestaetigen.
+```
+
 ## 2026-12-18
 
 ```
