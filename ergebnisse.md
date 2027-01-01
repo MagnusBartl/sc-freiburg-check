@@ -1,5 +1,42 @@
 # SC Freiburg – Ergebnisverlauf
 
+## 2027-01-01
+
+```
+Naechste 5 Spiele:
+2027-01-09 - Bundesliga (15. Spieltag) - 1. FC Köln vs. SC Freiburg
+2027-01-13 - Bundesliga (16. Spieltag) - SC Freiburg vs. Hamburger SV
+2027-01-16 - Bundesliga (17. Spieltag) - Borussia Dortmund vs. SC Freiburg
+2027-01-23 - Bundesliga (18. Spieltag) - SV Werder Bremen vs. SC Freiburg
+2027-01-30 - Bundesliga (19. Spieltag) - SC Freiburg vs. SC Paderborn 07
+
+Bundesliga: Läuft, naechstes Spiel 09.01.2027, Auswaertsspiel bei 1. FC Koeln (15. Spieltag) - erstes Spiel nach der Winterpause. Tabellenplatz 2, 30 Punkte aus 14 Spielen (9S/3U/2N), Tordifferenz +15 (unveraendert zur Vorwoche, Winterpause).
+
+Letzte Ergebnisse:
+- 20.12.2026 (14. Spieltag): SC Freiburg 2:1 VfB Stuttgart
+- 13.12.2026 (13. Spieltag): 1. FSV Mainz 05 1:4 SC Freiburg
+- 05.12.2026 (12. Spieltag): SC Freiburg 1:1 TSG Hoffenheim
+- 29.11.2026 (11. Spieltag): SC Freiburg 2:2 RB Leipzig
+- 21.11.2026 (10. Spieltag): SV Elversberg 0:1 SC Freiburg
+
+DFB-Pokal: Viertelfinale terminiert - Gegner Eintracht Frankfurt - Termin 2./3. Februar 2027, Heimrecht weiterhin nicht zweifelsfrei bestaetigt
+
+Conference League: Ligaphase als Tabellenzweiter abgeschlossen - direkt im Achtelfinale - Achtelfinal-Auslosung am 26.02.2027, Spieltermine 11./18.03.2027, Gegner noch offen
+
+News der Woche:
+- SWR-Kommentar (30.12.): Freiburg zur "Fussball-Mannschaft des Jahres 2026" gekuert - Europa-League-Finale, CL-Achtelfinale direkt erreicht, DFB-Pokal-Viertelfinale, Rekordumsatz 212,1 Mio. Euro, Jahresueberschuss 30,5 Mio. Euro, schuldenfrei
+- Louey Ben Farhat kehrt vorzeitig von der Karlsruhe-Leihe zurueck, soll laut Sportdirektor Saier Anfang Januar zur Mannschaft stossen
+- Asien-Cup-Risiko (07.01.-05.02.): Goto und Suzuki koennten bei weitem Abschneiden Japans mehrere Rueckrunden-Spiele verpassen
+- Derry Scherhant (Zehenverletzung) wird im neuen Jahr zur Mannschaft zurueckerwartet, genaues Comeback-Datum offen
+
+Experteneinschaetzungen:
+- SWR/Sportschau (Johann Schicklinski): Freiburg habe den Sprung zum finanziell und sportlich gefestigten Spitzenklub geschafft - schuldenfrei, Rekordumsatz, Europapokal-Erfolge in allen drei Wettbewerben 2026
+- t-online: Platz 2 nach dem Stuttgart-Sieg ist keine Ueberraschung, sondern logische Konsequenz einer starken Hinrunde
+- ran.de (Joyn): Sieht Freiburg bereit fuer den "grossen Wurf", warnt aber vor duenner Kaderbreite angesichts mehrerer Ausfaelle (Lienhart, Rosenfelder, Scherhant) plus moeglichem Asien-Cup-Abzug von Goto/Suzuki
+
+Hinweis: api.openligadb.de bleibt per WebFetch vollstaendig gesperrt (DNS-Aufloesung schlaegt fehl). Alle Daten stammen aus WebSearch-Recherchen. Die Bundesliga-Tabelle ist winterpausenbedingt gegenueber dem 25.12. unveraendert; neu verifiziert wurden diesmal die Plaetze 6-10 (Augsburg, Elversberg, Frankfurt, Bremen, Hoffenheim). Platz 11 (Koeln, 17 Punkte) liess sich mangels verlaesslicher Tordifferenz nicht aufnehmen. Der genaue Wochentag/die Anstosszeit des 18. Spieltags gegen Werder Bremen (22./23./24.01.) sowie das Heimrecht im DFB-Pokal-Viertelfinale blieben trotz erneuter Recherche ungeklaert. Fuer Testspiele der Männer in der Winterpause wurden keine verlaesslichen Termine gefunden.
+```
+
 ## 2026-12-25
 
 ```
